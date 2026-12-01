@@ -454,7 +454,7 @@ function toon(){
     const eenMelding = (m, hoofd) => { const x = m.x, u = uitleg(x);
       const weg = NG.has(x);
       return `<div class="mld${weg ? " isweg" : ""}"><button type="button" class="wd geenprint" data-wd="${esc(x.id)}" title="${weg ? "Weer tonen" : "Geen last: deze melding niet meer tonen" + (x.cat === "markt" ? " (alle weken van deze markt)" : "")}">${weg ? "↺ terug" : "🚫 geen last"}</button>${hoofd ? "" : `<span class="h h-${x.hinder}">${x.hinder}</span> `}<b>${esc(x.label)}</b>${nw(x)} — ${esc(x.titel)}${u ? `<div class="uit">${esc(u)}</div>` : ""}<div class="meta">${match(m.niveau, m.afstand)} · ${esc(wanneer(x))}${x.url ? ` · <a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">bron</a>` : ""}</div></div>`; };
-    const meldCel = c => eenMelding(c.m[0], true) + (c.m.length > 1 ? `<details class="meer"><summary>+${c.m.length - 1} andere melding${c.m.length > 2 ? "en" : ""} hier</summary>${c.m.slice(1).map(m => eenMelding(m, false)).join("")}</details>` : "");
+    const meldCel = c => eenMelding(c.m[0], true) + (c.m.length > 1 ? `<details class="meer" open><summary>+${c.m.length - 1} andere melding${c.m.length > 2 ? "en" : ""} hier</summary>${c.m.slice(1).map(m => eenMelding(m, false)).join("")}</details>` : "");
     const zoekLink = t => { const q = [t.naam, `${t.straat} ${t.nr}`.trim(), t.postcode, t.plaats].filter(Boolean).join(" ");
       return `<a class="zk geenprint" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer" title="Openingstijden zelf controleren in Google Maps">🔎 controleer</a>`; };
     const naamR = t => t.naam ? `<div class="meta">${esc(t.naam)}</div>` : "";
