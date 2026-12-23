@@ -828,14 +828,20 @@ def build_markets(cfg, today: dt.date, horizon_end: dt.date):
     d = today
     while d <= horizon_end:
         for m in cfg.get("markten", []):
+            if "pariteit2027" in m and d.isocalendar().week % 2 != (m["pariteit2027"] ^ int(d.year < 2027)):
+                continue
             if d.weekday() == m["dag"] and d.isoformat() not in m.get("vervalt", []):
+                eind = m["tot"]
+                zomer = m.get("zomer")
+                if zomer and zomer[0] <= d.month <= zomer[1]:
+                    eind = zomer[2]
                 items.append({
                     "id": f"markt-{m['plaats']}-{m['locatie']}-{d.isoformat()}", "plaats": m["plaats"], "cat": "markt",
                     "label": "Weekmarkt", "titel": f"Weekmarkt {m['locatie']}", "locatie": m["locatie"],
-                    "start": f"{d.isoformat()}T{m['van']}", "eind": f"{d.isoformat()}T{m['tot']}",
-                    "tijd": f"{m['van']}–{m['tot']}", "hinder": "middel" if "entrum" in m["locatie"] else "laag",
+                    "start": f"{d.isoformat()}T{m['van'] or '00:00'}", "eind": f"{d.isoformat()}T{eind or '23:59'}",
+                    "tijd": f"{m['van']}–{eind}" if eind else "Tijden controleren", "hinder": "middel" if "entrum" in m["locatie"] else "laag",
                     "snelweg": False, "toelichting": "", "dag": DAGEN[m["dag"]],
-                    "bron": m.get("bron", "config"), "pc4": m.get("pc4", []), "straten": m.get("straten", []), "bron_type": "Marktrooster", "url": "",
+                    "bron": m.get("bron", "config"), "pc4": m.get("pc4", []), "straten": m.get("straten", []), "bron_type": "Marktrooster", "url": m.get("url", ""),
                 })
         d += dt.timedelta(days=1)
     return items
@@ -1140,6 +1146,8 @@ def main():
 
     cfg = json.loads(Path(a.config).read_text("utf-8"))
     plaatsen = json.loads(Path(a.gemeenten).read_text("utf-8"))["gemeenten"]
+    if Path(a.config).resolve() == (ROOT / "config.json").resolve():
+        cfg["markten"].extend(json.loads((ROOT / "weekmarkten.json").read_text("utf-8")))
     horizon = int(cfg.get("horizon_dagen", 30))
     now = dt.datetime.fromisoformat(a.nu).astimezone(dt.timezone.utc) if a.nu else dt.datetime.now(dt.timezone.utc)
     today = now.astimezone(TZ).date()
@@ -1201,6 +1209,7 @@ def main():
     out = {
         "gegenereerd": now.astimezone(TZ).isoformat(timespec="minutes"),
         "horizon_dagen": horizon,
+        "postcodeboek": json.loads((ROOT / "postcodes.json").read_text("utf-8")),
         "plaatsen": [{k: p[k] for k in ("naam", "provincie", "lat", "lon")} for p in plaatsen],
         "favorieten": cfg.get("favorieten", []),
         "status": status,

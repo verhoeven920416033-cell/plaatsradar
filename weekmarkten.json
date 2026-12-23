@@ -1,0 +1,5023 @@
+[
+ {
+  "plaats": "Roosendaal",
+  "dag": 0,
+  "locatie": "Nieuwe Markt, 4701 AK Roosendaal",
+  "pc4": [
+   "4701"
+  ],
+  "straten": [
+   "Nieuwe Markt"
+  ],
+  "van": "09:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/roosendaal/weekmarkt-roosendaal"
+ },
+ {
+  "plaats": "Moerdijk",
+  "dag": 0,
+  "locatie": "Hofstraat, 4797 AC Willemstad",
+  "pc4": [
+   "4797"
+  ],
+  "straten": [
+   "Hofstraat"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/willemstad/weekmarkt-willemstad"
+ },
+ {
+  "plaats": "Oosterhout",
+  "dag": 0,
+  "locatie": "Spoorstraat, 4849 AS Dorst",
+  "pc4": [
+   "4849"
+  ],
+  "straten": [
+   "Spoorstraat"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/dorst/weekmarkt-dorst"
+ },
+ {
+  "plaats": "Dongen",
+  "dag": 0,
+  "locatie": "Hoge Ham, 5104 JC Dongen",
+  "pc4": [
+   "5104"
+  ],
+  "straten": [
+   "Hoge Ham"
+  ],
+  "van": "13:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/dongen/weekmarkt-dongen"
+ },
+ {
+  "plaats": "Maashorst",
+  "dag": 0,
+  "locatie": "Markt, 5401 GN Uden",
+  "pc4": [
+   "5401"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/uden/weekmarkt-uden"
+ },
+ {
+  "plaats": "Gemert-Bakel",
+  "dag": 0,
+  "locatie": "Ridderplein, 5421 CX Gemert",
+  "pc4": [
+   "5421"
+  ],
+  "straten": [
+   "Ridderplein"
+  ],
+  "van": "12:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/gemert/weekmarkt-gemert"
+ },
+ {
+  "plaats": "Venray",
+  "dag": 0,
+  "locatie": "Henseniusplein, 5801 BB Venray",
+  "pc4": [
+   "5801"
+  ],
+  "straten": [
+   "Henseniusplein"
+  ],
+  "van": "11:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/venray/weekmarkt-venray"
+ },
+ {
+  "plaats": "Cranendonck",
+  "pc4": [
+   "6021"
+  ],
+  "dag": 0,
+  "locatie": "Markt, Budel",
+  "straten": [
+   "Markt"
+  ],
+  "van": "11:30",
+  "tot": "16:30",
+  "url": "https://uwmarktspecialist.nl/markten/cranendonck/over-de-markten/",
+  "bron": "uwmarktspecialist.nl"
+ },
+ {
+  "plaats": "Valkenburg aan de Geul",
+  "dag": 0,
+  "locatie": "Valkenburg",
+  "pc4": [
+   "6301"
+  ],
+  "straten": [],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/valkenburg/weekmarkt-valkenburg"
+ },
+ {
+  "plaats": "Nijmegen",
+  "dag": 0,
+  "locatie": "Grote Markt, 6511 KA Nijmegen",
+  "pc4": [
+   "6511"
+  ],
+  "straten": [
+   "Grote Markt"
+  ],
+  "van": "09:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nijmegen/warenmarkt-grote-markt-nijmegen"
+ },
+ {
+  "plaats": "Nijmegen",
+  "dag": 0,
+  "locatie": "Kelfkensbos, 6511 TA Nijmegen",
+  "pc4": [
+   "6511"
+  ],
+  "straten": [
+   "Kelfkensbos"
+  ],
+  "van": "09:00",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nijmegen/warenmarkt-kelfkensbos-nijmegen"
+ },
+ {
+  "plaats": "Ede",
+  "dag": 0,
+  "locatie": "Marktplein, 6711 AW Ede",
+  "pc4": [
+   "6711"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/ede/weekmarkt-ede-centrum"
+ },
+ {
+  "plaats": "Apeldoorn",
+  "dag": 0,
+  "locatie": "Marktplein, 7311 LR Apeldoorn",
+  "pc4": [
+   "7311"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "09:00",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/apeldoorn/warenmarkt-binnenstad-apeldoorn"
+ },
+ {
+  "plaats": "Ermelo",
+  "dag": 1,
+  "locatie": "Raadhuisplein, 3851 NT Ermelo",
+  "pc4": [
+   "3851"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/ermelo/weekmarkt-ermelo"
+ },
+ {
+  "plaats": "Culemborg",
+  "dag": 1,
+  "locatie": "Varkensmarkt, 4101 CK Culemborg",
+  "pc4": [
+   "4101"
+  ],
+  "straten": [
+   "Varkensmarkt"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/culemborg/weekmarkt-culemborg"
+ },
+ {
+  "plaats": "Altena",
+  "dag": 1,
+  "locatie": "De Nieuwe Es, 4254 AW Sleeuwijk",
+  "pc4": [
+   "4254"
+  ],
+  "straten": [
+   "De Nieuwe Es"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/sleeuwijk/weekmarkt-sleeuwijk"
+ },
+ {
+  "plaats": "Altena",
+  "dag": 1,
+  "locatie": "Markt, 4261 DC Wijk en Aalburg",
+  "pc4": [
+   "4261"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wijk-en-aalburg/weekmarkt-wijk-en-aalburg"
+ },
+ {
+  "plaats": "Halderberge",
+  "dag": 1,
+  "locatie": "Julianalaan, 4731 JM Oudenbosch",
+  "pc4": [
+   "4731"
+  ],
+  "straten": [
+   "Julianalaan"
+  ],
+  "van": "12:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oudenbosch/weekmarkt-oudenbosch"
+ },
+ {
+  "plaats": "Moerdijk",
+  "dag": 1,
+  "locatie": "Voorstraat, 4793 EV Fijnaart",
+  "pc4": [
+   "4793"
+  ],
+  "straten": [
+   "Voorstraat"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/fijnaart/weekmarkt-fijnaart"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 1,
+  "locatie": "Veemarktplein, 4811 ZB Breda",
+  "pc4": [
+   "4811"
+  ],
+  "straten": [
+   "Veemarktplein"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/breda/biologische-boerenmarkt-veemarktplein-breda"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 1,
+  "locatie": "Grote Markt, 4811 XR Breda",
+  "pc4": [
+   "4811"
+  ],
+  "straten": [
+   "Grote Markt"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/breda/weekmarkt-grote-markt-breda"
+ },
+ {
+  "plaats": "Drimmelen",
+  "dag": 1,
+  "locatie": "Terheijden",
+  "pc4": [
+   "4844"
+  ],
+  "straten": [],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/terheijden/weekmarkt-terheijden"
+ },
+ {
+  "plaats": "Zundert",
+  "dag": 1,
+  "locatie": "Lindekensplein, 4891 CJ Rijsbergen",
+  "pc4": [
+   "4891"
+  ],
+  "straten": [
+   "Lindekensplein"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/rijsbergen/weekmarkt-rijsbergen"
+ },
+ {
+  "plaats": "Geertruidenberg",
+  "dag": 1,
+  "locatie": "Heereplein, 4941 DD Raamsdonksveer",
+  "pc4": [
+   "4941"
+  ],
+  "straten": [
+   "Heereplein"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/raamsdonksveer/weekmarkt-raamsdonksveer"
+ },
+ {
+  "plaats": "Tilburg",
+  "dag": 1,
+  "locatie": "Tongerloplein, 5071 CX Udenhout",
+  "pc4": [
+   "5071"
+  ],
+  "straten": [
+   "Tongerloplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/udenhout/weekmarkt-udenhout"
+ },
+ {
+  "plaats": "Baarle-Nassau",
+  "dag": 1,
+  "locatie": "Sint Annaplein, 5111 CA Baarle-Nassau",
+  "pc4": [
+   "5111"
+  ],
+  "straten": [
+   "Sint Annaplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/baarle-nassau/weekmarkt-baarle-nassau"
+ },
+ {
+  "plaats": "'s-Hertogenbosch",
+  "dag": 1,
+  "locatie": "Brink, 5236 AR 's-Hertogenbosch",
+  "pc4": [
+   "5236"
+  ],
+  "straten": [
+   "Brink"
+  ],
+  "van": "08:30",
+  "tot": "15:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/s-hertogenbosch/weekmarkt-empel"
+ },
+ {
+  "plaats": "Sint-Michielsgestel",
+  "dag": 1,
+  "locatie": "Groot Grinsel, 5275 BZ Den Dungen",
+  "pc4": [
+   "5275"
+  ],
+  "straten": [
+   "Groot Grinsel"
+  ],
+  "van": "08:30",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/den-dungen/weekmarkt-den-dungen"
+ },
+ {
+  "plaats": "Sint-Michielsgestel",
+  "dag": 1,
+  "locatie": "Gemonde",
+  "pc4": [
+   "5294"
+  ],
+  "straten": [],
+  "van": "12:30",
+  "tot": "16:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/gemonde/minimarkt-gemonde"
+ },
+ {
+  "plaats": "Zaltbommel",
+  "dag": 1,
+  "locatie": "Markt, 5301 AL Zaltbommel",
+  "pc4": [
+   "5301"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/zaltbommel/weekmarkt-zaltbommel"
+ },
+ {
+  "plaats": "Oss",
+  "dag": 1,
+  "locatie": "Terwaenen, 5341 DJ Oss",
+  "pc4": [
+   "5341"
+  ],
+  "straten": [
+   "Terwaenen"
+  ],
+  "van": "08:30",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oss/weekmarkt-oss"
+ },
+ {
+  "plaats": "Maashorst",
+  "dag": 1,
+  "locatie": "Schakelplein, 5408 AW Volkel",
+  "pc4": [
+   "5408"
+  ],
+  "straten": [
+   "Schakelplein"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/volkel/minimarkt-volkel"
+ },
+ {
+  "plaats": "Bladel",
+  "dag": 1,
+  "locatie": "Markt, 5527 EN Hapert",
+  "pc4": [
+   "5527"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/hapert/weekmarkt-hapert"
+ },
+ {
+  "plaats": "Bergeijk",
+  "dag": 1,
+  "locatie": "'t Hof, 5571 EL Bergeijk",
+  "pc4": [
+   "5571"
+  ],
+  "straten": [
+   "'t Hof"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/bergeijk/weekmarkt-bergeijk"
+ },
+ {
+  "plaats": "Waalre",
+  "dag": 1,
+  "locatie": "Den Hof, 5582 JZ Waalre",
+  "pc4": [
+   "5582"
+  ],
+  "straten": [
+   "Den Hof"
+  ],
+  "van": "12:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/waalre/weekmarkt-waalre-den-hof"
+ },
+ {
+  "plaats": "Oirschot",
+  "dag": 1,
+  "locatie": "Markt, 5688 AJ Oirschot",
+  "pc4": [
+   "5688"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oirschot/weekmarkt-oirschot"
+ },
+ {
+  "plaats": "Helmond",
+  "dag": 1,
+  "locatie": "Hoofdstraat, 5706 AP Helmond",
+  "pc4": [
+   "5706"
+  ],
+  "straten": [
+   "Hoofdstraat"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/helmond/weekmarkt-mierlo-hout-helmond"
+ },
+ {
+  "plaats": "Laarbeek",
+  "dag": 1,
+  "locatie": "Heuvel, 5737 BX Lieshout",
+  "pc4": [
+   "5737"
+  ],
+  "straten": [
+   "Heuvel"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/lieshout/weekmarkt-lieshout"
+ },
+ {
+  "plaats": "Gemert-Bakel",
+  "dag": 1,
+  "locatie": "Sint Wilbertsplein, 5761 BK Bakel",
+  "pc4": [
+   "5761"
+  ],
+  "straten": [
+   "Sint Wilbertsplein"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/bakel/weekmarkt-bakel"
+ },
+ {
+  "plaats": "Horst aan de Maas",
+  "dag": 1,
+  "locatie": "Wilhelminaplein, 5961 ES Horst",
+  "pc4": [
+   "5961"
+  ],
+  "straten": [
+   "Wilhelminaplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/horst/weekmarkt-horst"
+ },
+ {
+  "plaats": "Sittard-Geleen",
+  "dag": 1,
+  "locatie": "Burg. Kotenplein, 6127 BN Grevenbicht",
+  "pc4": [
+   "6127"
+  ],
+  "straten": [
+   "Burg. Kotenplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/grevenbicht/weekmarkt-grevenbicht"
+ },
+ {
+  "plaats": "Vaals",
+  "dag": 1,
+  "locatie": "Koningin Julianaplein, 6291 AS Vaals",
+  "pc4": [
+   "6291"
+  ],
+  "straten": [
+   "Koningin Julianaplein"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/vaals/weekmarkt-vaals"
+ },
+ {
+  "plaats": "Heerlen",
+  "dag": 1,
+  "locatie": "Bongerd / Promenade, 6411 JM Heerlen",
+  "pc4": [
+   "6411"
+  ],
+  "straten": [
+   "Bongerd / Promenade"
+  ],
+  "van": "08:30",
+  "tot": "15:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heerlen/weekmarkt-heerlen-centrum"
+ },
+ {
+  "plaats": "Nijmegen",
+  "dag": 1,
+  "locatie": "Leuvensbroek, 6546 TA Nijmegen",
+  "pc4": [
+   "6546"
+  ],
+  "straten": [
+   "Leuvensbroek"
+  ],
+  "van": "08:30",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nijmegen/wijkmarkt-leuvensbroek-nijmegen"
+ },
+ {
+  "plaats": "Berg en Dal",
+  "dag": 1,
+  "locatie": "Spoorlaan, 6562 AL Groesbeek",
+  "pc4": [
+   "6562"
+  ],
+  "straten": [
+   "Spoorlaan"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/groesbeek/weekmarkt-groesbeek"
+ },
+ {
+  "plaats": "Gennep",
+  "dag": 1,
+  "locatie": "Jan Lindersplein, Gennep",
+  "pc4": [
+   "6591"
+  ],
+  "straten": [
+   "Jan Lindersplein"
+  ],
+  "van": "08:30",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/gennep/weekmarkt-gennep"
+ },
+ {
+  "plaats": "Beuningen",
+  "dag": 1,
+  "locatie": "Julianaplein, 6641 CT Beuningen Gld",
+  "pc4": [
+   "6641"
+  ],
+  "straten": [
+   "Julianaplein"
+  ],
+  "van": "07:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/beuningen-gld/weekmarkt-beuningen"
+ },
+ {
+  "plaats": "Overbetuwe",
+  "dag": 1,
+  "locatie": "Julianaplein, 6671 CA Zetten",
+  "pc4": [
+   "6671"
+  ],
+  "straten": [
+   "Julianaplein"
+  ],
+  "van": "12:30",
+  "tot": "16:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/zetten/weekmarkt-zetten"
+ },
+ {
+  "plaats": "Renkum",
+  "dag": 1,
+  "locatie": "Europaplein, 6871 ZA Renkum",
+  "pc4": [
+   "6871"
+  ],
+  "straten": [
+   "Europaplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/renkum/weekmarkt-renkum"
+ },
+ {
+  "plaats": "Duiven",
+  "dag": 1,
+  "locatie": "Parkeerterrein Thuvinestraat, 6921 BB Duiven",
+  "pc4": [
+   "6921"
+  ],
+  "straten": [
+   "Parkeerterrein Thuvinestraat"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/duiven/weekmarkt-duiven"
+ },
+ {
+  "plaats": "Brummen",
+  "dag": 1,
+  "locatie": "Oranje Nassauplein, 6961 CJ Eerbeek",
+  "pc4": [
+   "6961"
+  ],
+  "straten": [
+   "Oranje Nassauplein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/eerbeek/weekmarkt-eerbeek"
+ },
+ {
+  "plaats": "Brummen",
+  "dag": 1,
+  "locatie": "Marktplein, 6971 AA Brummen",
+  "pc4": [
+   "6971"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/brummen/weekmarkt-brummen"
+ },
+ {
+  "plaats": "Zevenaar",
+  "dag": 1,
+  "locatie": "Parkeerterrein Dorpshuis, Angerlo",
+  "pc4": [
+   "6986"
+  ],
+  "straten": [
+   "Parkeerterrein Dorpshuis"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/angerlo/weekmarkt-angerlo"
+ },
+ {
+  "plaats": "Doetinchem",
+  "dag": 1,
+  "locatie": "Raadhuisstraat, 7001 EW Doetinchem",
+  "pc4": [
+   "7001"
+  ],
+  "straten": [
+   "Raadhuisstraat"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/doetinchem/dinsdagmarkt-doetinchem"
+ },
+ {
+  "plaats": "Berkelland",
+  "dag": 1,
+  "locatie": "Brink, 7151 CR Eibergen",
+  "pc4": [
+   "7151"
+  ],
+  "straten": [
+   "Brink"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/eibergen/weekmarkt-eibergen"
+ },
+ {
+  "plaats": "Berkelland",
+  "dag": 1,
+  "locatie": "Vlearmoesplein, 7161 DW Neede",
+  "pc4": [
+   "7161"
+  ],
+  "straten": [
+   "Vlearmoesplein"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/neede/weekmarkt-neede"
+ },
+ {
+  "plaats": "Lochem",
+  "dag": 1,
+  "locatie": "Ons Plein, 7217 TM Harfsen",
+  "pc4": [
+   "7217"
+  ],
+  "straten": [
+   "Ons Plein"
+  ],
+  "van": "13:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/harfsen/weekmarkt-harfsen"
+ },
+ {
+  "plaats": "Lochem",
+  "dag": 1,
+  "locatie": "Berkelweg, 7218 AS Almen",
+  "pc4": [
+   "7218"
+  ],
+  "straten": [
+   "Berkelweg"
+  ],
+  "van": "11:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/almen/weekmarkt-almen"
+ },
+ {
+  "plaats": "Apeldoorn",
+  "dag": 1,
+  "locatie": "Violierenplein, 7329 DR Apeldoorn",
+  "pc4": [
+   "7329"
+  ],
+  "straten": [
+   "Violierenplein"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/apeldoorn/warenmarkt-de-maten-apeldoorn"
+ },
+ {
+  "plaats": "Elburg",
+  "dag": 1,
+  "locatie": "Het Schootsveld, Elburg",
+  "pc4": [
+   "8081"
+  ],
+  "straten": [
+   "Het Schootsveld"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/elburg/weekmarkt-elburg"
+ },
+ {
+  "plaats": "Heerde",
+  "dag": 1,
+  "locatie": "Klapperdijk, 8191 AC Wapenveld",
+  "pc4": [
+   "8191"
+  ],
+  "straten": [
+   "Klapperdijk"
+  ],
+  "van": "08:30",
+  "tot": "14:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wapenveld/minimarkt-wapenveld"
+ },
+ {
+  "plaats": "Harderwijk",
+  "dag": 2,
+  "locatie": "Tonselsedreef, 3845 CX Harderwijk",
+  "pc4": [
+   "3845"
+  ],
+  "straten": [
+   "Tonselsedreef"
+  ],
+  "van": "08:30",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/harderwijk/weekmarkt-drielanden-harderwijk"
+ },
+ {
+  "plaats": "Putten",
+  "dag": 2,
+  "locatie": "Fontanusplein, 3881 BZ Putten",
+  "pc4": [
+   "3881"
+  ],
+  "straten": [
+   "Fontanusplein"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/putten/weekmarkt-putten"
+ },
+ {
+  "plaats": "Scherpenzeel",
+  "dag": 2,
+  "locatie": "Marktstraat, 3925 JS Scherpenzeel",
+  "pc4": [
+   "3925"
+  ],
+  "straten": [
+   "Marktstraat"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/scherpenzeel/weekmarkt-scherpenzeel"
+ },
+ {
+  "plaats": "Woensdrecht",
+  "dag": 2,
+  "locatie": "Marktplein Tulpstraat/Breestraat, 4645 EC Putte",
+  "pc4": [
+   "4645"
+  ],
+  "straten": [
+   "Marktplein Tulpstraat/Breestraat"
+  ],
+  "van": "08:30",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/putte/weekmarkt-putte"
+ },
+ {
+  "plaats": "Steenbergen",
+  "dag": 2,
+  "locatie": "Markt, 4651 BC Steenbergen",
+  "pc4": [
+   "4651"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "13:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/steenbergen/weekmarkt-steenbergen"
+ },
+ {
+  "plaats": "Roosendaal",
+  "dag": 2,
+  "locatie": "Torenplein, 4724 BX Wouw",
+  "pc4": [
+   "4724"
+  ],
+  "straten": [
+   "Torenplein"
+  ],
+  "van": "09:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wouw/weekmarkt-wouw"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 2,
+  "locatie": "Heksenwaag, 4823 JT Breda",
+  "pc4": [
+   "4823"
+  ],
+  "straten": [
+   "Heksenwaag"
+  ],
+  "van": "09:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/breda/wijkmarkt-heksenwiel-breda"
+ },
+ {
+  "plaats": "Alphen-Chaam",
+  "dag": 2,
+  "locatie": "Galderseweg / Sint Jacobsstraat, 4855 AK Galder",
+  "pc4": [
+   "4855"
+  ],
+  "straten": [
+   "Galderseweg / Sint Jacobsstraat"
+  ],
+  "van": "14:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/galder/weekmarkt-galder"
+ },
+ {
+  "plaats": "Alphen-Chaam",
+  "dag": 2,
+  "locatie": "Wouwerdries, 4861 BK Chaam",
+  "pc4": [
+   "4861"
+  ],
+  "straten": [
+   "Wouwerdries"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/chaam/weekmarkt-chaam"
+ },
+ {
+  "plaats": "Etten-Leur",
+  "dag": 2,
+  "locatie": "Raadhuisplein, 4873 BH Etten-Leur",
+  "pc4": [
+   "4873"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/etten-leur/weekmarkt-etten-leur-centrum"
+ },
+ {
+  "plaats": "Oosterhout",
+  "dag": 2,
+  "locatie": "Zuiderhout, 4904 AV Oosterhout",
+  "pc4": [
+   "4904"
+  ],
+  "straten": [
+   "Zuiderhout"
+  ],
+  "van": "11:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oosterhout/weekmarkt-oosterhout-zuiderhout"
+ },
+ {
+  "plaats": "Drimmelen",
+  "dag": 2,
+  "locatie": "Raadhuisplein, 4921 ZJ Made",
+  "pc4": [
+   "4921"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/made/weekmarkt-made"
+ },
+ {
+  "plaats": "Tilburg",
+  "dag": 2,
+  "locatie": "Besterdplein, 5014 HN Tilburg",
+  "pc4": [
+   "5014"
+  ],
+  "straten": [
+   "Besterdplein"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/tilburg/weekmarkt-besterd-tilburg"
+ },
+ {
+  "plaats": "Alphen-Chaam",
+  "dag": 2,
+  "locatie": "Willibrordplein, 5131 AV Alphen",
+  "pc4": [
+   "5131"
+  ],
+  "straten": [
+   "Willibrordplein"
+  ],
+  "van": "10:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/alphen/weekmarkt-alphen"
+ },
+ {
+  "plaats": "Waalwijk",
+  "dag": 2,
+  "locatie": "Raadhuisplein, 5141 KG Waalwijk",
+  "pc4": [
+   "5141"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/waalwijk/weekmarkt-waalwijk"
+ },
+ {
+  "plaats": "Waalwijk",
+  "dag": 2,
+  "locatie": "Dorpsplein, 5165 CJ Waspik",
+  "pc4": [
+   "5165"
+  ],
+  "straten": [
+   "Dorpsplein"
+  ],
+  "van": "08:30",
+  "tot": "11:45",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/waspik/weekmarkt-waspik"
+ },
+ {
+  "plaats": "'s-Hertogenbosch",
+  "dag": 2,
+  "locatie": "Markt, 5211 JW 's-Hertogenbosch",
+  "pc4": [
+   "5211"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "15:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/s-hertogenbosch/warenmarkt-s-hertogenbosch"
+ },
+ {
+  "plaats": "Sint-Michielsgestel",
+  "dag": 2,
+  "locatie": "Mercuriusplein, 5258 AW Berlicum",
+  "pc4": [
+   "5258"
+  ],
+  "straten": [
+   "Mercuriusplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/berlicum/weekmarkt-berlicum"
+ },
+ {
+  "plaats": "Boxtel",
+  "dag": 2,
+  "locatie": "Oude Postbaan, 5298 AS Liempde",
+  "pc4": [
+   "5298"
+  ],
+  "straten": [
+   "Oude Postbaan"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/liempde/weekmarkt-liempde"
+ },
+ {
+  "plaats": "Maashorst",
+  "dag": 2,
+  "locatie": "Nieuw Heijtmorgen, 5375 AK Reek",
+  "pc4": [
+   "5375"
+  ],
+  "straten": [
+   "Nieuw Heijtmorgen"
+  ],
+  "van": "14:00",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/reek/minimarkt-reek"
+ },
+ {
+  "plaats": "Bernheze",
+  "dag": 2,
+  "locatie": "'t Dorp, 5384 MB Heesch",
+  "pc4": [
+   "5384"
+  ],
+  "straten": [
+   "'t Dorp"
+  ],
+  "van": "13:00",
+  "tot": "16:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heesch/weekmarkt-heesch"
+ },
+ {
+  "plaats": "Oss",
+  "dag": 2,
+  "locatie": "Dorpsplein, 5386 CL Geffen",
+  "pc4": [
+   "5386"
+  ],
+  "straten": [
+   "Dorpsplein"
+  ],
+  "van": "09:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/geffen/weekmarkt-geffen"
+ },
+ {
+  "plaats": "Land van Cuijk",
+  "dag": 2,
+  "locatie": "Louis Jansenplein, 5431 BV Cuijk",
+  "pc4": [
+   "5431"
+  ],
+  "straten": [
+   "Louis Jansenplein"
+  ],
+  "van": "11:00",
+  "tot": "16:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/cuijk/weekmarkt-cuijk"
+ },
+ {
+  "plaats": "Land van Cuijk",
+  "dag": 2,
+  "locatie": "Markt, 5451 BS Mill",
+  "pc4": [
+   "5451"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/mill/weekmarkt-mill"
+ },
+ {
+  "plaats": "Bernheze",
+  "dag": 2,
+  "locatie": "Molenhoeven, 5472 PX Loosbroek",
+  "pc4": [
+   "5472"
+  ],
+  "straten": [
+   "Molenhoeven"
+  ],
+  "van": "13:30",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/loosbroek/weekmarkt-loosbroek"
+ },
+ {
+  "plaats": "Bladel",
+  "dag": 2,
+  "locatie": "Valensplein, 5528 AL Hoogeloon",
+  "pc4": [
+   "5528"
+  ],
+  "straten": [
+   "Valensplein"
+  ],
+  "van": "10:30",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/hoogeloon/weekmarkt-hoogeloon"
+ },
+ {
+  "plaats": "Bladel",
+  "dag": 2,
+  "locatie": "Zandstraat / Kerkstraat, 5529 AM Casteren",
+  "pc4": [
+   "5529"
+  ],
+  "straten": [
+   "Zandstraat / Kerkstraat"
+  ],
+  "van": "09:00",
+  "tot": "10:15",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/casteren/weekmarkt-casteren"
+ },
+ {
+  "plaats": "Bladel",
+  "dag": 2,
+  "locatie": "Markt, 5531 BC Bladel",
+  "pc4": [
+   "5531"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "11:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/bladel/weekmarkt-bladel"
+ },
+ {
+  "plaats": "Someren",
+  "pc4": [
+   "5711"
+  ],
+  "dag": 2,
+  "locatie": "Wilhelminaplein, Someren",
+  "straten": [
+   "Wilhelminaplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "url": "https://www.someren.nl/nieuws/nieuwsbericht/artikel/weekmarkt-someren-dit-verandert-er",
+  "bron": "www.someren.nl",
+  "pariteit2027": 1
+ },
+ {
+  "plaats": "Asten",
+  "pc4": [
+   "5721"
+  ],
+  "dag": 2,
+  "locatie": "Burgemeester Ruttenplein, Asten",
+  "straten": [
+   "Burgemeester Ruttenplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "url": "https://www.asten.nl/nieuws/artikel/weekmarkt-vanaf-2027-in-de-even-weken",
+  "bron": "www.asten.nl",
+  "pariteit2027": 0
+ },
+ {
+  "plaats": "Laarbeek",
+  "dag": 2,
+  "locatie": "Piet van Thielplein, 5741 CP Beek en Donk",
+  "pc4": [
+   "5741"
+  ],
+  "straten": [
+   "Piet van Thielplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/beek-en-donk/weekmarkt-beek-en-donk"
+ },
+ {
+  "plaats": "Land van Cuijk",
+  "dag": 2,
+  "locatie": "Sint Anthonis",
+  "pc4": [
+   "5845"
+  ],
+  "straten": [],
+  "van": "13:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/sint-anthonis/weekmarkt-sint-anthonis"
+ },
+ {
+  "plaats": "Venlo",
+  "dag": 2,
+  "locatie": "Monseigneur Nolensplein, 5911 GG Venlo",
+  "pc4": [
+   "5911"
+  ],
+  "straten": [
+   "Monseigneur Nolensplein"
+  ],
+  "van": "09:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/venlo/woensdagmarkt-venlo"
+ },
+ {
+  "plaats": "Peel en Maas",
+  "dag": 2,
+  "locatie": "Markt, 5981 AP Panningen",
+  "pc4": [
+   "5981"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/panningen/weekmarkt-panningen"
+ },
+ {
+  "plaats": "Nederweert",
+  "dag": 2,
+  "locatie": "Raadhuisplein, 6031 VR Nederweert",
+  "pc4": [
+   "6031"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nederweert/weekmarkt-nederweert"
+ },
+ {
+  "plaats": "Weert",
+  "dag": 2,
+  "locatie": "Kerkplein, 6039 GH Stramproy",
+  "pc4": [
+   "6039"
+  ],
+  "straten": [
+   "Kerkplein"
+  ],
+  "van": "13:30",
+  "tot": "16:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/stramproy/weekmarkt-stramproy"
+ },
+ {
+  "plaats": "Roermond",
+  "dag": 2,
+  "locatie": "Stationsplein, 6041 GN Roermond",
+  "pc4": [
+   "6041"
+  ],
+  "straten": [
+   "Stationsplein"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/roermond/biologische-markt-roermond"
+ },
+ {
+  "plaats": "Roermond",
+  "dag": 2,
+  "locatie": "Munsterplein, 6041 HD Roermond",
+  "pc4": [
+   "6041"
+  ],
+  "straten": [
+   "Munsterplein"
+  ],
+  "van": "09:30",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/roermond/woensdagmarkt-roermond"
+ },
+ {
+  "plaats": "Echt-Susteren",
+  "dag": 2,
+  "locatie": "Nieuwe Markt, 6101 CV Echt",
+  "pc4": [
+   "6101"
+  ],
+  "straten": [
+   "Nieuwe Markt"
+  ],
+  "van": "12:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/echt/weekmarkt-echt"
+ },
+ {
+  "plaats": "Sittard-Geleen",
+  "dag": 2,
+  "locatie": "Borner Markt, 6121 LT Born",
+  "pc4": [
+   "6121"
+  ],
+  "straten": [
+   "Borner Markt"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/born/weekmarkt-born"
+ },
+ {
+  "plaats": "Stein",
+  "dag": 2,
+  "locatie": "Raadhuisplein, 6171 JC Stein",
+  "pc4": [
+   "6171"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "12:00",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/stein/weekmarkt-stein"
+ },
+ {
+  "plaats": "Beek",
+  "dag": 2,
+  "locatie": "Markt, 6191 JK Beek",
+  "pc4": [
+   "6191"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/beek/weekmarkt-beek"
+ },
+ {
+  "plaats": "Maastricht",
+  "dag": 2,
+  "locatie": "Markt, 6211 CL Maastricht",
+  "pc4": [
+   "6211"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "15:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/maastricht/woensdagmarkt-maastricht"
+ },
+ {
+  "plaats": "Eijsden-Margraten",
+  "dag": 2,
+  "locatie": "Raadhuisplein, 6267 CW Cadier en Keer",
+  "pc4": [
+   "6267"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "09:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/cadier-en-keer/weekmarkt-cadier-en-keer"
+ },
+ {
+  "plaats": "Gulpen-Wittem",
+  "dag": 2,
+  "locatie": "Mechelen",
+  "pc4": [
+   "6281"
+  ],
+  "straten": [],
+  "van": "14:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/mechelen/weekmarkt-mechelen"
+ },
+ {
+  "plaats": "Kerkrade",
+  "dag": 2,
+  "locatie": "Carboonplein, 6466 CX Kerkrade",
+  "pc4": [
+   "6466"
+  ],
+  "straten": [
+   "Carboonplein"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/kerkrade/weekmarkt-spekholzerheide-kerkrade"
+ },
+ {
+  "plaats": "Nijmegen",
+  "dag": 2,
+  "locatie": "Couwenbergstraat, 6535 RW Nijmegen",
+  "pc4": [
+   "6535"
+  ],
+  "straten": [
+   "Couwenbergstraat"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nijmegen/wijkmarkt-hatert-nijmegen"
+ },
+ {
+  "plaats": "Berg en Dal",
+  "dag": 2,
+  "locatie": "Kastanjeplein, 6566 EL Millingen aan de Rijn",
+  "pc4": [
+   "6566"
+  ],
+  "straten": [
+   "Kastanjeplein"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/millingen-aan-de-rijn/weekmarkt-millingen-aan-de-rijn"
+ },
+ {
+  "plaats": "West Maas en Waal",
+  "dag": 2,
+  "locatie": "Pastoor Schoenmakersstraat, Boven-Leeuwen",
+  "pc4": [
+   "6657"
+  ],
+  "straten": [
+   "Pastoor Schoenmakersstraat"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/boven-leeuwen/weekmarkt-boven-leeuwen"
+ },
+ {
+  "plaats": "Nijmegen",
+  "dag": 2,
+  "locatie": "Frankrijkstraat, 6663 MB Lent",
+  "pc4": [
+   "6663"
+  ],
+  "straten": [
+   "Frankrijkstraat"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/lent/wijkmarkt-frankrijkstraat-lent"
+ },
+ {
+  "plaats": "Wageningen",
+  "dag": 2,
+  "locatie": "Markt, 6701 CZ Wageningen",
+  "pc4": [
+   "6701"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:30",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wageningen/weekmarkt-wageningen"
+ },
+ {
+  "plaats": "Ede",
+  "dag": 2,
+  "locatie": "Edeseweg, 6733 AA Wekerom",
+  "pc4": [
+   "6733"
+  ],
+  "straten": [
+   "Edeseweg"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wekerom/weekmarkt-wekerom"
+ },
+ {
+  "plaats": "Rheden",
+  "dag": 2,
+  "locatie": "Ericaplein, 6951 CP Dieren",
+  "pc4": [
+   "6951"
+  ],
+  "straten": [
+   "Ericaplein"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/dieren/weekmarkt-dieren"
+ },
+ {
+  "plaats": "Doesburg",
+  "dag": 2,
+  "locatie": "Kloostertuin, 6981 DW Doesburg",
+  "pc4": [
+   "6981"
+  ],
+  "straten": [
+   "Kloostertuin"
+  ],
+  "van": "08:00",
+  "tot": "13:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/doesburg/weekmarkt-doesburg"
+ },
+ {
+  "plaats": "Winterswijk",
+  "pc4": [
+   "7101"
+  ],
+  "dag": 2,
+  "locatie": "Markt, Winterswijk",
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "url": "https://markt-winterswijk.nl/openingstijden/",
+  "bron": "markt-winterswijk.nl",
+  "zomer": [
+   6,
+   8,
+   "14:00"
+  ]
+ },
+ {
+  "plaats": "Lochem",
+  "dag": 2,
+  "locatie": "Schoolstraat, 7211 BC Eefde",
+  "pc4": [
+   "7211"
+  ],
+  "straten": [
+   "Schoolstraat"
+  ],
+  "van": "14:00",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/eefde/weekmarkt-eefde"
+ },
+ {
+  "plaats": "Lochem",
+  "dag": 2,
+  "locatie": "Hoofdstraat, 7213 CX Gorssel",
+  "pc4": [
+   "7213"
+  ],
+  "straten": [
+   "Hoofdstraat"
+  ],
+  "van": "12:30",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/gorssel/weekmarkt-gorssel"
+ },
+ {
+  "plaats": "Zutphen",
+  "dag": 2,
+  "locatie": "Dreiumme, 7232 CN Warnsveld",
+  "pc4": [
+   "7232"
+  ],
+  "straten": [
+   "Dreiumme"
+  ],
+  "van": "07:30",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/warnsveld/weekmarkt-warnsveld"
+ },
+ {
+  "plaats": "Lochem",
+  "dag": 2,
+  "locatie": "Markt, 7241 AA Lochem",
+  "pc4": [
+   "7241"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/lochem/weekmarkt-lochem"
+ },
+ {
+  "plaats": "Berkelland",
+  "dag": 2,
+  "locatie": "Veemarkt, 7271 AH Borculo",
+  "pc4": [
+   "7271"
+  ],
+  "straten": [
+   "Veemarkt"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/borculo/weekmarkt-borculo"
+ },
+ {
+  "plaats": "Apeldoorn",
+  "dag": 2,
+  "locatie": "Winkelcentrum 't Fort, 7325 DZ Apeldoorn",
+  "pc4": [
+   "7325"
+  ],
+  "straten": [
+   "Winkelcentrum 't Fort"
+  ],
+  "van": "10:30",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/apeldoorn/warenmarkt-osseveld-apeldoorn"
+ },
+ {
+  "plaats": "Hattem",
+  "dag": 2,
+  "locatie": "Stadslaan, 8051 NE Hattem",
+  "pc4": [
+   "8051"
+  ],
+  "straten": [
+   "Stadslaan"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/hattem/weekmarkt-hattem"
+ },
+ {
+  "plaats": "Epe",
+  "dag": 2,
+  "locatie": "Marktplein, 8161 EE Epe",
+  "pc4": [
+   "8161"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/epe/weekmarkt-epe"
+ },
+ {
+  "plaats": "Barneveld",
+  "dag": 3,
+  "locatie": "Gowthorpeplein, 3772 CC Barneveld",
+  "pc4": [
+   "3772"
+  ],
+  "straten": [
+   "Gowthorpeplein"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/barneveld/weekmarkt-barneveld"
+ },
+ {
+  "plaats": "Neder-Betuwe",
+  "dag": 3,
+  "locatie": "Swaenenstate, 4043 KE Opheusden",
+  "pc4": [
+   "4043"
+  ],
+  "straten": [
+   "Swaenenstate"
+  ],
+  "van": "14:00",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/opheusden/weekmarkt-opheusden"
+ },
+ {
+  "plaats": "Altena",
+  "dag": 3,
+  "locatie": "Kerkweg/Rijksweg, 4255 GA Nieuwendijk",
+  "pc4": [
+   "4255"
+  ],
+  "straten": [
+   "Kerkweg/Rijksweg"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nieuwendijk/weekmarkt-nieuwendijk"
+ },
+ {
+  "plaats": "Altena",
+  "dag": 3,
+  "locatie": "Vrijheidsplein, 4271 AW Dussen",
+  "pc4": [
+   "4271"
+  ],
+  "straten": [
+   "Vrijheidsplein"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/dussen/weekmarkt-dussen"
+ },
+ {
+  "plaats": "Altena",
+  "dag": 3,
+  "locatie": "Kerkstraat, 4273 CA Hank",
+  "pc4": [
+   "4273"
+  ],
+  "straten": [
+   "Kerkstraat"
+  ],
+  "van": "13:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/hank/weekmarkt-hank"
+ },
+ {
+  "plaats": "Altena",
+  "dag": 3,
+  "locatie": "Parelplein, 4284 GA Rijswijk (NB)",
+  "pc4": [
+   "4284"
+  ],
+  "straten": [
+   "Parelplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/rijswijk-nb/weekmarkt-parelplein-rijswijk"
+ },
+ {
+  "plaats": "Altena",
+  "dag": 3,
+  "locatie": "'t Rond, 4285 DE Woudrichem",
+  "pc4": [
+   "4285"
+  ],
+  "straten": [
+   "'t Rond"
+  ],
+  "van": "12:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/woudrichem/weekmarkt-woudrichem"
+ },
+ {
+  "plaats": "Altena",
+  "dag": 3,
+  "locatie": "Mr. L.A. Donkerstraat, 4286 BS Almkerk",
+  "pc4": [
+   "4286"
+  ],
+  "straten": [
+   "Mr. L.A. Donkerstraat"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/almkerk/weekmarkt-almkerk"
+ },
+ {
+  "plaats": "Bergen op Zoom",
+  "dag": 3,
+  "locatie": "Korenbeursplein, 4611 PS Bergen op Zoom",
+  "pc4": [
+   "4611"
+  ],
+  "straten": [
+   "Korenbeursplein"
+  ],
+  "van": "09:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/bergen-op-zoom/weekmarkt-bergen-op-zoom"
+ },
+ {
+  "plaats": "Steenbergen",
+  "dag": 3,
+  "locatie": "Raadhuisplein, 4671 DA Dinteloord",
+  "pc4": [
+   "4671"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/dinteloord/weekmarkt-dinteloord"
+ },
+ {
+  "plaats": "Roosendaal",
+  "dag": 3,
+  "locatie": "Kerkplein, 4726 AH Heerle",
+  "pc4": [
+   "4726"
+  ],
+  "straten": [
+   "Kerkplein"
+  ],
+  "van": "09:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heerle/weekmarkt-heerle"
+ },
+ {
+  "plaats": "Halderberge",
+  "dag": 3,
+  "locatie": "Sint Janstraat, 4741 AM Hoeven",
+  "pc4": [
+   "4741"
+  ],
+  "straten": [
+   "Sint Janstraat"
+  ],
+  "van": "09:00",
+  "tot": "13:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/hoeven/weekmarkt-hoeven"
+ },
+ {
+  "plaats": "Halderberge",
+  "dag": 3,
+  "locatie": "Markt, 4751 HS Oud Gastel",
+  "pc4": [
+   "4751"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "13:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oud-gastel/weekmarkt-oud-gastel"
+ },
+ {
+  "plaats": "Moerdijk",
+  "dag": 3,
+  "locatie": "Markt, 4761 CD Zevenbergen",
+  "pc4": [
+   "4761"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "10:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/zevenbergen/weekmarkt-zevenbergen"
+ },
+ {
+  "plaats": "Moerdijk",
+  "dag": 3,
+  "locatie": "Parkeerterrein Westerstraat, 4791 HV Klundert",
+  "pc4": [
+   "4791"
+  ],
+  "straten": [
+   "Parkeerterrein Westerstraat"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/klundert/weekmarkt-klundert"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 3,
+  "locatie": "Moerwijk, 4826 HN Breda",
+  "pc4": [
+   "4826"
+  ],
+  "straten": [
+   "Moerwijk"
+  ],
+  "van": "09:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/breda/wijkmarkt-hoge-vucht-breda"
+ },
+ {
+  "plaats": "Oosterhout",
+  "dag": 3,
+  "locatie": "Spoorstraat, 4849 AS Dorst",
+  "pc4": [
+   "4849"
+  ],
+  "straten": [
+   "Spoorstraat"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/dorst/weekmarkt-dorst"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 3,
+  "locatie": "Dorpsplein, 4851 CP Ulvenhout",
+  "pc4": [
+   "4851"
+  ],
+  "straten": [
+   "Dorpsplein"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/ulvenhout/weekmarkt-ulvenhout"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 3,
+  "locatie": "Jack van Gilsplein, 4854 CB Bavel",
+  "pc4": [
+   "4854"
+  ],
+  "straten": [
+   "Jack van Gilsplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/bavel/weekmarkt-bavel"
+ },
+ {
+  "plaats": "Zundert",
+  "dag": 3,
+  "locatie": "Nassauplein, 4881 CL Zundert",
+  "pc4": [
+   "4881"
+  ],
+  "straten": [
+   "Nassauplein"
+  ],
+  "van": "08:00",
+  "tot": "15:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/zundert/weekmarkt-zundert"
+ },
+ {
+  "plaats": "Drimmelen",
+  "dag": 3,
+  "locatie": "Lage Zwaluwe",
+  "pc4": [
+   "4926"
+  ],
+  "straten": [],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/lage-zwaluwe/weekmarkt-lage-zwaluwe"
+ },
+ {
+  "plaats": "Tilburg",
+  "dag": 3,
+  "locatie": "Westermarkt, 5042 MD Tilburg",
+  "pc4": [
+   "5042"
+  ],
+  "straten": [
+   "Westermarkt"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/tilburg/weekmarkt-westermarkt-tilburg"
+ },
+ {
+  "plaats": "Tilburg",
+  "dag": 3,
+  "locatie": "Heyhoefpromenade, 5043 RH Tilburg",
+  "pc4": [
+   "5043"
+  ],
+  "straten": [
+   "Heyhoefpromenade"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/tilburg/weekmarkt-heyhoef-tilburg"
+ },
+ {
+  "plaats": "Goirle",
+  "dag": 3,
+  "locatie": "Kloosterplein, 5051 AR Goirle",
+  "pc4": [
+   "5051"
+  ],
+  "straten": [
+   "Kloosterplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/goirle/weekmarkt-goirle"
+ },
+ {
+  "plaats": "Tilburg",
+  "dag": 3,
+  "locatie": "Koningsoord, 5057 DK Berkel-Enschot",
+  "pc4": [
+   "5057"
+  ],
+  "straten": [
+   "Koningsoord"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/berkel-enschot/weekmarkt-berkel-enschot"
+ },
+ {
+  "plaats": "Oisterwijk",
+  "dag": 3,
+  "locatie": "De Lind, 5061 HT Oisterwijk",
+  "pc4": [
+   "5061"
+  ],
+  "straten": [
+   "De Lind"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oisterwijk/weekmarkt-oisterwijk"
+ },
+ {
+  "plaats": "Oisterwijk",
+  "dag": 3,
+  "locatie": "Mgr. Bekkersplein, 5076 AV Haaren",
+  "pc4": [
+   "5076"
+  ],
+  "straten": [
+   "Mgr. Bekkersplein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/haaren/weekmarkt-haaren"
+ },
+ {
+  "plaats": "Hilvarenbeek",
+  "dag": 3,
+  "locatie": "Hilverhof, 5081 AV Hilvarenbeek",
+  "pc4": [
+   "5081"
+  ],
+  "straten": [
+   "Hilverhof"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/hilvarenbeek/weekmarkt-hilvarenbeek"
+ },
+ {
+  "plaats": "Gilze en Rijen",
+  "dag": 3,
+  "locatie": "Wilhelminaplein, 5121 ES Rijen",
+  "pc4": [
+   "5121"
+  ],
+  "straten": [
+   "Wilhelminaplein"
+  ],
+  "van": "12:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/rijen/weekmarkt-rijen"
+ },
+ {
+  "plaats": "Waalwijk",
+  "dag": 3,
+  "locatie": "Raadhuisplein, 5161 CG Sprang-Capelle",
+  "pc4": [
+   "5161"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/sprang-capelle/weekmarkt-sprang-capelle"
+ },
+ {
+  "plaats": "'s-Hertogenbosch",
+  "dag": 3,
+  "locatie": "Helftheuvelpassage, 5224 AP 's-Hertogenbosch",
+  "pc4": [
+   "5224"
+  ],
+  "straten": [
+   "Helftheuvelpassage"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/s-hertogenbosch/weekmarkt-helftheuvel-s-hertogenbosch"
+ },
+ {
+  "plaats": "'s-Hertogenbosch",
+  "dag": 3,
+  "locatie": "Rompertpassage, 5233 AP 's-Hertogenbosch",
+  "pc4": [
+   "5233"
+  ],
+  "straten": [
+   "Rompertpassage"
+  ],
+  "van": "07:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/s-hertogenbosch/weekmarkt-de-rompert-s-hertogenbosch"
+ },
+ {
+  "plaats": "'s-Hertogenbosch",
+  "dag": 3,
+  "locatie": "De Driesprong, 5241 TJ Rosmalen",
+  "pc4": [
+   "5241"
+  ],
+  "straten": [
+   "De Driesprong"
+  ],
+  "van": "09:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/rosmalen/weekmarkt-rosmalen"
+ },
+ {
+  "plaats": "Heusden",
+  "dag": 3,
+  "locatie": "Plein, 5251 AT Vlijmen",
+  "pc4": [
+   "5251"
+  ],
+  "straten": [
+   "Plein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/vlijmen/weekmarkt-vlijmen"
+ },
+ {
+  "plaats": "Vught",
+  "dag": 3,
+  "locatie": "Moleneindplein, 5262 CX Vught",
+  "pc4": [
+   "5262"
+  ],
+  "straten": [
+   "Moleneindplein"
+  ],
+  "van": "12:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/vught/weekmarkt-vught"
+ },
+ {
+  "plaats": "Oss",
+  "dag": 3,
+  "locatie": "Kerkplein, 5351 EJ Berghem",
+  "pc4": [
+   "5351"
+  ],
+  "straten": [
+   "Kerkplein"
+  ],
+  "van": "13:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/berghem/weekmarkt-berghem"
+ },
+ {
+  "plaats": "'s-Hertogenbosch",
+  "dag": 3,
+  "locatie": "Nuland",
+  "pc4": [
+   "5391"
+  ],
+  "straten": [],
+  "van": "08:30",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nuland/weekmarkt-nuland"
+ },
+ {
+  "plaats": "Maashorst",
+  "dag": 3,
+  "locatie": "Kerkstraat, 5411 EA Zeeland NB",
+  "pc4": [
+   "5411"
+  ],
+  "straten": [
+   "Kerkstraat"
+  ],
+  "van": "14:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/zeeland-nb/minimarkt-zeeland"
+ },
+ {
+  "plaats": "Meierijstad",
+  "dag": 3,
+  "locatie": "Meierijplein, 5461 HJ Veghel",
+  "pc4": [
+   "5461"
+  ],
+  "straten": [
+   "Meierijplein"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/veghel/weekmarkt-veghel"
+ },
+ {
+  "plaats": "Valkenswaard",
+  "dag": 3,
+  "locatie": "Markt, 5554 CA Valkenswaard",
+  "pc4": [
+   "5554"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/valkenswaard/weekmarkt-valkenswaard"
+ },
+ {
+  "plaats": "Heeze-Leende",
+  "dag": 3,
+  "locatie": "Jan Deckersstraat, 5591 HS Heeze",
+  "pc4": [
+   "5591"
+  ],
+  "straten": [
+   "Jan Deckersstraat"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heeze/weekmarkt-heeze"
+ },
+ {
+  "plaats": "Son en Breugel",
+  "dag": 3,
+  "locatie": "Raadhuisplein, 5691 AL Son en Breugel",
+  "pc4": [
+   "5691"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "12:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/son-en-breugel/weekmarkt-son-en-breugel"
+ },
+ {
+  "plaats": "Laarbeek",
+  "dag": 3,
+  "locatie": "Heindertweg, 5735 CD Aarle-Rixtel",
+  "pc4": [
+   "5735"
+  ],
+  "straten": [
+   "Heindertweg"
+  ],
+  "van": "08:45",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/aarle-rixtel/weekmarkt-aarle-rixtel"
+ },
+ {
+  "plaats": "Land van Cuijk",
+  "dag": 3,
+  "locatie": "Raadhuisplein, 5831 JX Boxmeer",
+  "pc4": [
+   "5831"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "13:00",
+  "tot": "16:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/boxmeer/weekmarkt-boxmeer"
+ },
+ {
+  "plaats": "Venlo",
+  "dag": 3,
+  "locatie": "Muldersplein, 5951 CZ Belfeld",
+  "pc4": [
+   "5951"
+  ],
+  "straten": [
+   "Muldersplein"
+  ],
+  "van": "14:00",
+  "tot": "19:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/belfeld/weekmarkt-belfeld"
+ },
+ {
+  "plaats": "Maasgouw",
+  "dag": 3,
+  "locatie": "Markt, 6051 DZ Maasbracht",
+  "pc4": [
+   "6051"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "12:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/maasbracht/weekmarkt-maasbracht"
+ },
+ {
+  "plaats": "Leudal",
+  "dag": 3,
+  "locatie": "Raadhuisplein, 6081 BB Haelen",
+  "pc4": [
+   "6081"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/haelen/weekmarkt-haelen"
+ },
+ {
+  "plaats": "Echt-Susteren",
+  "dag": 3,
+  "locatie": "Willibrordusplein, 6114 LW Susteren",
+  "pc4": [
+   "6114"
+  ],
+  "straten": [
+   "Willibrordusplein"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/susteren/weekmarkt-susteren"
+ },
+ {
+  "plaats": "Sittard-Geleen",
+  "dag": 3,
+  "locatie": "Markt, 6131 EK Sittard",
+  "pc4": [
+   "6131"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/sittard/weekmarkt-sittard"
+ },
+ {
+  "plaats": "Sittard-Geleen",
+  "dag": 3,
+  "locatie": "Markt, 6161 GN Geleen",
+  "pc4": [
+   "6161"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "10:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/geleen/versmarkt-geleen"
+ },
+ {
+  "plaats": "Maastricht",
+  "dag": 3,
+  "locatie": "Ruiterij, 6221 EW Maastricht",
+  "pc4": [
+   "6221"
+  ],
+  "straten": [
+   "Ruiterij"
+  ],
+  "van": "13:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/maastricht/biomarkt-ruiterij-maastricht"
+ },
+ {
+  "plaats": "Meerssen",
+  "dag": 3,
+  "locatie": "Markt, 6231 LR Meerssen",
+  "pc4": [
+   "6231"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "15:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/meerssen/weekmarkt-meerssen"
+ },
+ {
+  "plaats": "Eijsden-Margraten",
+  "dag": 3,
+  "locatie": "von Geusauplein, 6245 GC Eijsden",
+  "pc4": [
+   "6245"
+  ],
+  "straten": [
+   "von Geusauplein"
+  ],
+  "van": "13:30",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/eijsden/weekmarkt-eijsden"
+ },
+ {
+  "plaats": "Eijsden-Margraten",
+  "dag": 3,
+  "locatie": "Amerikaplein, 6269 DA Margraten",
+  "pc4": [
+   "6269"
+  ],
+  "straten": [
+   "Amerikaplein"
+  ],
+  "van": "13:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/margraten/weekmarkt-margraten"
+ },
+ {
+  "plaats": "Gulpen-Wittem",
+  "dag": 3,
+  "locatie": "Gulpen",
+  "pc4": [
+   "6271"
+  ],
+  "straten": [],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/gulpen/weekmarkt-gulpen"
+ },
+ {
+  "plaats": "Valkenburg aan de Geul",
+  "dag": 3,
+  "locatie": "Grote Straat, 6325 EA Berg en Terblijt",
+  "pc4": [
+   "6325"
+  ],
+  "straten": [
+   "Grote Straat"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/berg-en-terblijt/weekmarkt-berg-en-terblijt"
+ },
+ {
+  "plaats": "Landgraaf",
+  "dag": 3,
+  "locatie": "Raadhuisplein, 6371 LA Landgraaf",
+  "pc4": [
+   "6371"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "08:00",
+  "tot": "15:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/landgraaf/weekmarkt-nieuwenhagen-landgraaf"
+ },
+ {
+  "plaats": "Heerlen",
+  "dag": 3,
+  "locatie": "Bongerd, 6411 JM Heerlen",
+  "pc4": [
+   "6411"
+  ],
+  "straten": [
+   "Bongerd"
+  ],
+  "van": "08:00",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heerlen/levensmiddelen-en-bloemenmarkt-heerlen"
+ },
+ {
+  "plaats": "Beekdaelen",
+  "dag": 3,
+  "locatie": "Bleekplaats, 6451 CD Schinveld",
+  "pc4": [
+   "6451"
+  ],
+  "straten": [
+   "Bleekplaats"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/schinveld/weekmarkt-schinveld"
+ },
+ {
+  "plaats": "Nijmegen",
+  "dag": 3,
+  "locatie": "Daniëlsplein, 6543 NA Nijmegen",
+  "pc4": [
+   "6543"
+  ],
+  "straten": [
+   "Daniëlsplein"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nijmegen/wijkmarkt-danielsplein-nijmegen"
+ },
+ {
+  "plaats": "Heumen",
+  "dag": 3,
+  "locatie": "Kerkplein, 6581 AC Malden",
+  "pc4": [
+   "6581"
+  ],
+  "straten": [
+   "Kerkplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/malden/weekmarkt-malden"
+ },
+ {
+  "plaats": "Wijchen",
+  "dag": 3,
+  "locatie": "Markt, 6602 AN Wijchen",
+  "pc4": [
+   "6602"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wijchen/weekmarkt-wijchen"
+ },
+ {
+  "plaats": "Overbetuwe",
+  "dag": 3,
+  "locatie": "Plein en Dorpsstraat, 6661 EL Elst",
+  "pc4": [
+   "6661"
+  ],
+  "straten": [
+   "Plein en Dorpsstraat"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/elst/weekmarkt-elst"
+ },
+ {
+  "plaats": "Lingewaard",
+  "dag": 3,
+  "locatie": "Markt, 6681 AE Bemmel",
+  "pc4": [
+   "6681"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "13:30",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/bemmel/weekmarkt-bemmel"
+ },
+ {
+  "plaats": "Ede",
+  "dag": 3,
+  "locatie": "Stadspoort, 6716 RH Ede",
+  "pc4": [
+   "6716"
+  ],
+  "straten": [
+   "Stadspoort"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/ede/donderdagmarkt-stadspoort-ede"
+ },
+ {
+  "plaats": "Renkum",
+  "dag": 3,
+  "locatie": "Raadhuisplein, 6861 GT Oosterbeek",
+  "pc4": [
+   "6861"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oosterbeek/weekmarkt-oosterbeek"
+ },
+ {
+  "plaats": "Rheden",
+  "dag": 3,
+  "locatie": "Den Heuvel, 6881 VA Velp",
+  "pc4": [
+   "6881"
+  ],
+  "straten": [
+   "Den Heuvel"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/velp-rheden/weekmarkt-velp"
+ },
+ {
+  "plaats": "Zevenaar",
+  "dag": 3,
+  "locatie": "Dorpsplein, 6911 AK Pannerden",
+  "pc4": [
+   "6911"
+  ],
+  "straten": [
+   "Dorpsplein"
+  ],
+  "van": "08:30",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/pannerden/weekmarkt-pannerden"
+ },
+ {
+  "plaats": "Doetinchem",
+  "dag": 3,
+  "locatie": "Koningin Wilhelminaplein, 7031 BH Wehl",
+  "pc4": [
+   "7031"
+  ],
+  "straten": [
+   "Koningin Wilhelminaplein"
+  ],
+  "van": "13:00",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wehl/weekmarkt-wehl"
+ },
+ {
+  "plaats": "Montferland",
+  "dag": 3,
+  "locatie": "Stadsplein, 7041 JA 's-Heerenberg",
+  "pc4": [
+   "7041"
+  ],
+  "straten": [
+   "Stadsplein"
+  ],
+  "van": "10:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/s-heerenberg/weekmarkt-s-heerenberg"
+ },
+ {
+  "plaats": "Oude IJsselstreek",
+  "dag": 3,
+  "locatie": "Markt, 7064 AZ Silvolde",
+  "pc4": [
+   "7064"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/silvolde/weekmarkt-silvolde"
+ },
+ {
+  "plaats": "Aalten",
+  "dag": 3,
+  "locatie": "Hoge Blik, 7121 CW Aalten",
+  "pc4": [
+   "7121"
+  ],
+  "straten": [
+   "Hoge Blik"
+  ],
+  "van": "08:00",
+  "tot": "12:15",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/aalten/weekmarkt-aalten"
+ },
+ {
+  "plaats": "Berkelland",
+  "dag": 3,
+  "locatie": "Mariaplein, 7156 MG Beltrum",
+  "pc4": [
+   "7156"
+  ],
+  "straten": [
+   "Mariaplein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/beltrum/minimarkt-beltrum"
+ },
+ {
+  "plaats": "Berkelland",
+  "dag": 3,
+  "locatie": "Lindevoort, 7157 AK Rekken",
+  "pc4": [
+   "7157"
+  ],
+  "straten": [
+   "Lindevoort"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/rekken/minimarkt-rekken"
+ },
+ {
+  "plaats": "Zutphen",
+  "dag": 3,
+  "locatie": "Zaadmarkt, 7201 DD Zutphen",
+  "pc4": [
+   "7201"
+  ],
+  "straten": [
+   "Zaadmarkt"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/zutphen/weekmarkt-zutphen"
+ },
+ {
+  "plaats": "Lochem",
+  "dag": 3,
+  "locatie": "Huenderstraat, 7245 BG Laren",
+  "pc4": [
+   "7245"
+  ],
+  "straten": [
+   "Huenderstraat"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/laren-lochem/weekmarkt-laren"
+ },
+ {
+  "plaats": "Apeldoorn",
+  "dag": 3,
+  "locatie": "Parkeerterrein Asselsestraat/Tuinstraat/Wilhelmina Druckerstraat, 7311 EP Apeldoorn",
+  "pc4": [
+   "7311"
+  ],
+  "straten": [
+   "Parkeerterrein Asselsestraat/Tuinstraat/Wilhelmina Druckerstraat"
+  ],
+  "van": "09:00",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/apeldoorn/biologische-markt-apeldoorn"
+ },
+ {
+  "plaats": "Apeldoorn",
+  "dag": 3,
+  "locatie": "Operaplein, 7323 EL Apeldoorn",
+  "pc4": [
+   "7323"
+  ],
+  "straten": [
+   "Operaplein"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/apeldoorn/warenmarkt-zevenhuizen-apeldoorn"
+ },
+ {
+  "plaats": "Nunspeet",
+  "dag": 3,
+  "locatie": "Markt, 8071 GJ Nunspeet",
+  "pc4": [
+   "8071"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nunspeet/weekmarkt-nunspeet"
+ },
+ {
+  "plaats": "Oldebroek",
+  "dag": 3,
+  "locatie": "Meidoornplein, 8091 JZ Wezep",
+  "pc4": [
+   "8091"
+  ],
+  "straten": [
+   "Meidoornplein"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wezep/weekmarkt-wezep"
+ },
+ {
+  "plaats": "Nijkerk",
+  "dag": 4,
+  "locatie": "Plein, 3861 AB Nijkerk",
+  "pc4": [
+   "3861"
+  ],
+  "straten": [
+   "Plein"
+  ],
+  "van": "10:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nijkerk/weekmarkt-nijkerk"
+ },
+ {
+  "plaats": "Nijkerk",
+  "dag": 4,
+  "locatie": "De Wiekslag, 3871 AR Hoevelaken",
+  "pc4": [
+   "3871"
+  ],
+  "straten": [
+   "De Wiekslag"
+  ],
+  "van": "08:30",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/hoevelaken/weekmarkt-hoevelaken"
+ },
+ {
+  "plaats": "Tiel",
+  "dag": 4,
+  "locatie": "Kamperfoelie, 4007 TL Tiel",
+  "pc4": [
+   "4007"
+  ],
+  "straten": [
+   "Kamperfoelie"
+  ],
+  "van": "12:00",
+  "tot": "19:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/tiel/weekmarkt-passewaaij-tiel"
+ },
+ {
+  "plaats": "West Betuwe",
+  "dag": 4,
+  "locatie": "Marktplein, 4191 AC Geldermalsen",
+  "pc4": [
+   "4191"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "07:00",
+  "tot": "13:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/geldermalsen/weekmarkt-geldermalsen"
+ },
+ {
+  "plaats": "Altena",
+  "dag": 4,
+  "locatie": "Plein bij de Romboutstoren, Hoofdgraaf, 4281 NM Andel",
+  "pc4": [
+   "4281"
+  ],
+  "straten": [
+   "Plein bij de Romboutstoren"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/andel/weekmarkt-andel"
+ },
+ {
+  "plaats": "Woensdrecht",
+  "dag": 4,
+  "locatie": "St. Lucasplein, 4631 LH Hoogerheide",
+  "pc4": [
+   "4631"
+  ],
+  "straten": [
+   "St. Lucasplein"
+  ],
+  "van": "13:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/hoogerheide/weekmarkt-hoogerheide"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 4,
+  "locatie": "Grote Markt, 4811 XR Breda",
+  "pc4": [
+   "4811"
+  ],
+  "straten": [
+   "Grote Markt"
+  ],
+  "van": "09:00",
+  "tot": "14:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/breda/weekmarkt-grote-markt-breda"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 4,
+  "locatie": "Markt, 4841 AC Prinsenbeek",
+  "pc4": [
+   "4841"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:30",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/prinsenbeek/weekmarkt-prinsenbeek"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 4,
+  "locatie": "Willem-Alexanderplein, 4847 AL Teteringen",
+  "pc4": [
+   "4847"
+  ],
+  "straten": [
+   "Willem-Alexanderplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/teteringen/weekmarkt-teteringen"
+ },
+ {
+  "plaats": "Etten-Leur",
+  "dag": 4,
+  "locatie": "Van Bergenplein, 4871 CD Etten-Leur",
+  "pc4": [
+   "4871"
+  ],
+  "straten": [
+   "Van Bergenplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/etten-leur/weekmarkt-van-bergenplein-etten-leur"
+ },
+ {
+  "plaats": "Oosterhout",
+  "dag": 4,
+  "locatie": "Arkendonk, 4907 XT Oosterhout",
+  "pc4": [
+   "4907"
+  ],
+  "straten": [
+   "Arkendonk"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oosterhout/weekmarkt-arkendonk-oosterhout"
+ },
+ {
+  "plaats": "Geertruidenberg",
+  "dag": 4,
+  "locatie": "Markt, 4931 BS Geertruidenberg",
+  "pc4": [
+   "4931"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/geertruidenberg/weekmarkt-geertruidenberg"
+ },
+ {
+  "plaats": "Geertruidenberg",
+  "dag": 4,
+  "locatie": "de Oude Melkhaven, 4944 AN Raamsdonk",
+  "pc4": [
+   "4944"
+  ],
+  "straten": [
+   "de Oude Melkhaven"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/raamsdonk/weekmarkt-raamsdonk"
+ },
+ {
+  "plaats": "Tilburg",
+  "dag": 4,
+  "locatie": "Wagnerplein, 5011 LP Tilburg",
+  "pc4": [
+   "5011"
+  ],
+  "straten": [
+   "Wagnerplein"
+  ],
+  "van": "09:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/tilburg/weekmarkt-wagnerplein-tilburg"
+ },
+ {
+  "plaats": "Tilburg",
+  "dag": 4,
+  "locatie": "Stadhuisplein, 5038 TB Tilburg",
+  "pc4": [
+   "5038"
+  ],
+  "straten": [
+   "Stadhuisplein"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/tilburg/weekmarkt-binnenstad-tilburg"
+ },
+ {
+  "plaats": "Oisterwijk",
+  "dag": 4,
+  "locatie": "Sint Jansplein, 5066 AR Moergestel",
+  "pc4": [
+   "5066"
+  ],
+  "straten": [
+   "Sint Jansplein"
+  ],
+  "van": "13:30",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/moergestel/weekmarkt-moergestel"
+ },
+ {
+  "plaats": "Hilvarenbeek",
+  "dag": 4,
+  "locatie": "Diessen",
+  "pc4": [
+   "5087"
+  ],
+  "straten": [],
+  "van": "14:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/diessen/weekmarkt-diessen"
+ },
+ {
+  "plaats": "Gilze en Rijen",
+  "dag": 4,
+  "locatie": "Nieuwstraat, 5126 CB Gilze",
+  "pc4": [
+   "5126"
+  ],
+  "straten": [
+   "Nieuwstraat"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/gilze/weekmarkt-gilze"
+ },
+ {
+  "plaats": "Heusden",
+  "dag": 4,
+  "locatie": "Raadhuisplein, 5151 JH Drunen",
+  "pc4": [
+   "5151"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/drunen/weekmarkt-drunen"
+ },
+ {
+  "plaats": "Loon op Zand",
+  "dag": 4,
+  "locatie": "Anton Pieckplein, 5171 CV Kaatsheuvel",
+  "pc4": [
+   "5171"
+  ],
+  "straten": [
+   "Anton Pieckplein"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/kaatsheuvel/weekmarkt-kaatsheuvel"
+ },
+ {
+  "plaats": "Loon op Zand",
+  "dag": 4,
+  "locatie": "Oranjeplein, 5175 BE Loon op Zand",
+  "pc4": [
+   "5175"
+  ],
+  "straten": [
+   "Oranjeplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/loon-op-zand/weekmarkt-loon-op-zand"
+ },
+ {
+  "plaats": "'s-Hertogenbosch",
+  "dag": 4,
+  "locatie": "Markt, 5211 JW 's-Hertogenbosch",
+  "pc4": [
+   "5211"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "13:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/s-hertogenbosch/biologische-markt-s-hertogenbosch"
+ },
+ {
+  "plaats": "'s-Hertogenbosch",
+  "dag": 4,
+  "locatie": "Lokerenpassage, 5235 KS 's-Hertogenbosch",
+  "pc4": [
+   "5235"
+  ],
+  "straten": [
+   "Lokerenpassage"
+  ],
+  "van": "08:00",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/s-hertogenbosch/weekmarkt-maaspoort-s-hertogenbosch"
+ },
+ {
+  "plaats": "Sint-Michielsgestel",
+  "dag": 4,
+  "locatie": "Driezeeg, 5258 LD Berlicum",
+  "pc4": [
+   "5258"
+  ],
+  "straten": [
+   "Driezeeg"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/berlicum/minimarkt-middelrode"
+ },
+ {
+  "plaats": "Sint-Michielsgestel",
+  "dag": 4,
+  "locatie": "Petrus Dondersplein, 5271 AA Sint-Michielsgestel",
+  "pc4": [
+   "5271"
+  ],
+  "straten": [
+   "Petrus Dondersplein"
+  ],
+  "van": "12:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/sint-michielsgestel/weekmarkt-sint-michielsgestel"
+ },
+ {
+  "plaats": "Boxtel",
+  "dag": 4,
+  "locatie": "Markt, 5281 AV Boxtel",
+  "pc4": [
+   "5281"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/boxtel/weekmarkt-boxtel"
+ },
+ {
+  "plaats": "Maasdriel",
+  "dag": 4,
+  "locatie": "Mgr. Zwijsenplein, 5331 BE Kerkdriel",
+  "pc4": [
+   "5331"
+  ],
+  "straten": [
+   "Mgr. Zwijsenplein"
+  ],
+  "van": "12:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/kerkdriel/weekmarkt-kerkdriel"
+ },
+ {
+  "plaats": "Land van Cuijk",
+  "dag": 4,
+  "locatie": "Hoofdwagt, 5361 EW Grave",
+  "pc4": [
+   "5361"
+  ],
+  "straten": [
+   "Hoofdwagt"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/grave/weekmarkt-grave"
+ },
+ {
+  "plaats": "Oss",
+  "dag": 4,
+  "locatie": "De Bleek, 5371 AP Ravenstein",
+  "pc4": [
+   "5371"
+  ],
+  "straten": [
+   "De Bleek"
+  ],
+  "van": "13:00",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/ravenstein/weekmarkt-ravenstein"
+ },
+ {
+  "plaats": "Oss",
+  "dag": 4,
+  "locatie": "Alard van Herpenplein, 5373 AH Herpen",
+  "pc4": [
+   "5373"
+  ],
+  "straten": [
+   "Alard van Herpenplein"
+  ],
+  "van": "09:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/herpen/weekmarkt-herpen"
+ },
+ {
+  "plaats": "Bernheze",
+  "dag": 4,
+  "locatie": "Raadhuisplein, 5388 GM Nistelrode",
+  "pc4": [
+   "5388"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "08:30",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nistelrode/weekmarkt-nistelrode"
+ },
+ {
+  "plaats": "Oss",
+  "dag": 4,
+  "locatie": "Marktplein, 5397 EV Lith",
+  "pc4": [
+   "5397"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "08:30",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/lith/weekmarkt-lith"
+ },
+ {
+  "plaats": "Maashorst",
+  "dag": 4,
+  "locatie": "Markt, 5401 GN Uden",
+  "pc4": [
+   "5401"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/uden/versmarkt-uden"
+ },
+ {
+  "plaats": "Meierijstad",
+  "dag": 4,
+  "locatie": "Hertog Janplein, 5469 BJ Erp",
+  "pc4": [
+   "5469"
+  ],
+  "straten": [
+   "Hertog Janplein"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/erp/weekmarkt-erp"
+ },
+ {
+  "plaats": "Bernheze",
+  "dag": 4,
+  "locatie": "Plein 1969, 5473 CW Heeswijk-Dinther",
+  "pc4": [
+   "5473"
+  ],
+  "straten": [
+   "Plein"
+  ],
+  "van": "08:30",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heeswijk-dinther/weekmarkt-heeswijk-dinther"
+ },
+ {
+  "plaats": "Meierijstad",
+  "dag": 4,
+  "locatie": "Markt, 5492 AB Sint-Oedenrode",
+  "pc4": [
+   "5492"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/sint-oedenrode/weekmarkt-sint-oedenrode"
+ },
+ {
+  "plaats": "Reusel-De Mierden",
+  "dag": 4,
+  "locatie": "Markt, 5541 KB Reusel",
+  "pc4": [
+   "5541"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "10:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/reusel/weekmarkt-reusel"
+ },
+ {
+  "plaats": "Helmond",
+  "dag": 4,
+  "locatie": "De Plaetse 1, 5708 ZK Helmond",
+  "pc4": [
+   "5708"
+  ],
+  "straten": [
+   "De Plaetse"
+  ],
+  "van": "14:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/helmond/duurzame-weekmarkt-brandevoort",
+  "vervalt": [
+   "2026-12-25",
+   "2027-01-01"
+  ]
+ },
+ {
+  "plaats": "Deurne",
+  "dag": 4,
+  "locatie": "Markt, 5751 BE Deurne",
+  "pc4": [
+   "5751"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "12:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/deurne/weekmarkt-deurne"
+ },
+ {
+  "plaats": "Bergen (L)",
+  "dag": 4,
+  "locatie": "Mosaïque, 5854 AZ Bergen L",
+  "pc4": [
+   "5854"
+  ],
+  "straten": [
+   "Mosaïque"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/bergen-l/weekmarkt-nieuw-bergen"
+ },
+ {
+  "plaats": "Venlo",
+  "dag": 4,
+  "locatie": "Kloosterstraat, 5921 HA Venlo",
+  "pc4": [
+   "5921"
+  ],
+  "straten": [
+   "Kloosterstraat"
+  ],
+  "van": "14:00",
+  "tot": "19:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/venlo/weekmarkt-blerick"
+ },
+ {
+  "plaats": "Venlo",
+  "dag": 4,
+  "locatie": "Markt, 5941 GA Velden",
+  "pc4": [
+   "5941"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/velden/weekmarkt-velden"
+ },
+ {
+  "plaats": "Beesel",
+  "dag": 4,
+  "locatie": "Raadhuisplein, 5953 AL Reuver",
+  "pc4": [
+   "5953"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "13:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/reuver/weekmarkt-reuver"
+ },
+ {
+  "plaats": "Roermond",
+  "dag": 4,
+  "locatie": "Parkeerplaats winkelcentrum Donderberg, 6043 JA Roermond",
+  "pc4": [
+   "6043"
+  ],
+  "straten": [
+   "Parkeerplaats winkelcentrum Donderberg"
+  ],
+  "van": "10:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/roermond/vrijdagmarkt-donderberg-roermond"
+ },
+ {
+  "plaats": "Roermond",
+  "dag": 4,
+  "locatie": "Markt, 6071 JD Swalmen",
+  "pc4": [
+   "6071"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "12:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/swalmen/vrijdagmarkt-swalmen"
+ },
+ {
+  "plaats": "Leudal",
+  "dag": 4,
+  "locatie": "Vlasstraat, 6093 EE Heythuysen",
+  "pc4": [
+   "6093"
+  ],
+  "straten": [
+   "Vlasstraat"
+  ],
+  "van": "13:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heythuysen/weekmarkt-heythuysen"
+ },
+ {
+  "plaats": "Maastricht",
+  "dag": 4,
+  "locatie": "Markt, 6211 CL Maastricht",
+  "pc4": [
+   "6211"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "15:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/maastricht/vrijdagmarkt-maastricht"
+ },
+ {
+  "plaats": "Meerssen",
+  "dag": 4,
+  "locatie": "Sint Agnesplein, 6241 CA Bunde",
+  "pc4": [
+   "6241"
+  ],
+  "straten": [
+   "Sint Agnesplein"
+  ],
+  "van": "09:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/bunde/weekmarkt-bunde"
+ },
+ {
+  "plaats": "Gulpen-Wittem",
+  "dag": 4,
+  "locatie": "Epen",
+  "pc4": [
+   "6285"
+  ],
+  "straten": [],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/epen/weekmarkt-epen"
+ },
+ {
+  "plaats": "Voerendaal",
+  "dag": 4,
+  "locatie": "Drossaert de Limpensplein, 6343 AW Klimmen",
+  "pc4": [
+   "6343"
+  ],
+  "straten": [
+   "Drossaert de Limpensplein"
+  ],
+  "van": "12:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/klimmen/weekmarkt-klimmen"
+ },
+ {
+  "plaats": "Beekdaelen",
+  "dag": 4,
+  "locatie": "Markt, 6361 CB Nuth",
+  "pc4": [
+   "6361"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "13:30",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nuth/weekmarkt-nuth"
+ },
+ {
+  "plaats": "Landgraaf",
+  "dag": 4,
+  "locatie": "Markt, 6372 AT Landgraaf",
+  "pc4": [
+   "6372"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "13:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/landgraaf/weekmarkt-schaesberg-landgraaf"
+ },
+ {
+  "plaats": "Landgraaf",
+  "dag": 4,
+  "locatie": "Hovenstraat, 6374 HB Landgraaf",
+  "pc4": [
+   "6374"
+  ],
+  "straten": [
+   "Hovenstraat"
+  ],
+  "van": "13:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/landgraaf/weekmarkt-ubach-over-worms-landgraaf"
+ },
+ {
+  "plaats": "Heerlen",
+  "dag": 4,
+  "locatie": "Wannerplein / Wannerstraat, 6413 ET Heerlen",
+  "pc4": [
+   "6413"
+  ],
+  "straten": [
+   "Wannerplein / Wannerstraat"
+  ],
+  "van": "13:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heerlen/weekmarkt-heerlerheide"
+ },
+ {
+  "plaats": "Heerlen",
+  "dag": 4,
+  "locatie": "Markt, 6431 LG Hoensbroek",
+  "pc4": [
+   "6431"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/hoensbroek/weekmarkt-hoensbroek"
+ },
+ {
+  "plaats": "Kerkrade",
+  "dag": 4,
+  "locatie": "Markt, 6461 EB Kerkrade",
+  "pc4": [
+   "6461"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/kerkrade/weekmarkt-kerkrade-centrum"
+ },
+ {
+  "plaats": "Nijmegen",
+  "dag": 4,
+  "locatie": "Meijhorst, 6537 JH Nijmegen",
+  "pc4": [
+   "6537"
+  ],
+  "straten": [
+   "Meijhorst"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nijmegen/wijkmarkt-meijhorst-nijmegen"
+ },
+ {
+  "plaats": "Druten",
+  "dag": 4,
+  "locatie": "Markt, 6651 BC Druten",
+  "pc4": [
+   "6651"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "14:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/druten/weekmarkt-druten"
+ },
+ {
+  "plaats": "West Maas en Waal",
+  "dag": 4,
+  "locatie": "Dorpsplein, 6658 CL Beneden-Leeuwen",
+  "pc4": [
+   "6658"
+  ],
+  "straten": [
+   "Dorpsplein"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/beneden-leeuwen/weekmarkt-beneden-leeuwen"
+ },
+ {
+  "plaats": "Overbetuwe",
+  "dag": 4,
+  "locatie": "Beemdhof, 6666 DL Heteren",
+  "pc4": [
+   "6666"
+  ],
+  "straten": [
+   "Beemdhof"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heteren/weekmarkt-heteren"
+ },
+ {
+  "plaats": "Lingewaard",
+  "dag": 4,
+  "locatie": "Julianaplein, 6691 BB Gendt",
+  "pc4": [
+   "6691"
+  ],
+  "straten": [
+   "Julianaplein"
+  ],
+  "van": "13:30",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/gendt/weekmarkt-gendt"
+ },
+ {
+  "plaats": "Ede",
+  "dag": 4,
+  "locatie": "Marktplein, 6721 JG Bennekom",
+  "pc4": [
+   "6721"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/bennekom/vrijdagmarkt-bennekom"
+ },
+ {
+  "plaats": "Ede",
+  "dag": 4,
+  "locatie": "Schras, 6744 WT Ederveen",
+  "pc4": [
+   "6744"
+  ],
+  "straten": [
+   "Schras"
+  ],
+  "van": "07:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/ederveen/weekmarkt-ederveen"
+ },
+ {
+  "plaats": "Arnhem",
+  "dag": 4,
+  "locatie": "Kerkplein, 6811 EA Arnhem",
+  "pc4": [
+   "6811"
+  ],
+  "straten": [
+   "Kerkplein"
+  ],
+  "van": "07:30",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/arnhem/weekmarkt-kerkplein-arnhem"
+ },
+ {
+  "plaats": "Lingewaard",
+  "dag": 4,
+  "locatie": "Markt en Langestraat, 6851 AG Huissen",
+  "pc4": [
+   "6851"
+  ],
+  "straten": [
+   "Markt en Langestraat"
+  ],
+  "van": "12:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/huissen/weekmarkt-huissen"
+ },
+ {
+  "plaats": "Renkum",
+  "dag": 4,
+  "locatie": "Dorpsplein, 6874 BE Wolfheze",
+  "pc4": [
+   "6874"
+  ],
+  "straten": [
+   "Dorpsplein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wolfheze/weekmarkt-wolfheze"
+ },
+ {
+  "plaats": "Zevenaar",
+  "dag": 4,
+  "locatie": "Raadhuisplein, 6901 GN Zevenaar",
+  "pc4": [
+   "6901"
+  ],
+  "straten": [
+   "Raadhuisplein"
+  ],
+  "van": "11:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/zevenaar/weekmarkt-zevenaar"
+ },
+ {
+  "plaats": "Zevenaar",
+  "dag": 4,
+  "locatie": "Markt, 6915 AH Lobith",
+  "pc4": [
+   "6915"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:30",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/lobith/weekmarkt-lobith"
+ },
+ {
+  "plaats": "Westervoort",
+  "dag": 4,
+  "locatie": "Dorpsplein, 6931 CZ Westervoort",
+  "pc4": [
+   "6931"
+  ],
+  "straten": [
+   "Dorpsplein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/westervoort/weekmarkt-westervoort"
+ },
+ {
+  "plaats": "Montferland",
+  "dag": 4,
+  "locatie": "Marktplein, 6942 AA Didam",
+  "pc4": [
+   "6942"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "10:30",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/didam/weekmarkt-didam"
+ },
+ {
+  "plaats": "Bronckhorst",
+  "dag": 4,
+  "locatie": "Markt, 7021 AA Zelhem",
+  "pc4": [
+   "7021"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "13:30",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/zelhem/weekmarkt-zelhem"
+ },
+ {
+  "plaats": "Oude IJsselstreek",
+  "dag": 4,
+  "locatie": "Kerkplein, 7051 CX Varsseveld",
+  "pc4": [
+   "7051"
+  ],
+  "straten": [
+   "Kerkplein"
+  ],
+  "van": "13:00",
+  "tot": "19:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/varsseveld/weekmarkt-varsseveld"
+ },
+ {
+  "plaats": "Oude IJsselstreek",
+  "dag": 4,
+  "locatie": "Marktplein, 7061 CW Terborg",
+  "pc4": [
+   "7061"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "13:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/terborg/weekmarkt-terborg"
+ },
+ {
+  "plaats": "Oude IJsselstreek",
+  "dag": 4,
+  "locatie": "Raadhuisstraat, 7081 AZ Gendringen",
+  "pc4": [
+   "7081"
+  ],
+  "straten": [
+   "Raadhuisstraat"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/gendringen/weekmarkt-gendringen"
+ },
+ {
+  "plaats": "Aalten",
+  "dag": 4,
+  "locatie": "Kerkstraat, 7091 CH Dinxperlo",
+  "pc4": [
+   "7091"
+  ],
+  "straten": [
+   "Kerkstraat"
+  ],
+  "van": "12:00",
+  "tot": "19:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/dinxperlo/weekmarkt-dinxperlo"
+ },
+ {
+  "plaats": "Oost Gelre",
+  "dag": 4,
+  "locatie": "Mattelierstraat, 7141 BR Groenlo",
+  "pc4": [
+   "7141"
+  ],
+  "straten": [
+   "Mattelierstraat"
+  ],
+  "van": "10:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/groenlo/weekmarkt-groenlo"
+ },
+ {
+  "plaats": "Bronckhorst",
+  "dag": 4,
+  "locatie": "Dorpsstraat, 7251 BB Vorden",
+  "pc4": [
+   "7251"
+  ],
+  "straten": [
+   "Dorpsstraat"
+  ],
+  "van": "07:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/vorden/weekmarkt-vorden"
+ },
+ {
+  "plaats": "Bronckhorst",
+  "dag": 4,
+  "locatie": "Raadhuisstraat, 7255 BL Hengelo (Gld)",
+  "pc4": [
+   "7255"
+  ],
+  "straten": [
+   "Raadhuisstraat"
+  ],
+  "van": "13:30",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/hengelo-gld/weekmarkt-hengelo-gld"
+ },
+ {
+  "plaats": "Berkelland",
+  "dag": 4,
+  "locatie": "Kerkplein, 7261 AZ Ruurlo",
+  "pc4": [
+   "7261"
+  ],
+  "straten": [
+   "Kerkplein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/ruurlo/weekmarkt-ruurlo"
+ },
+ {
+  "plaats": "Apeldoorn",
+  "dag": 4,
+  "locatie": "Schubertplein, 7333 DK Apeldoorn",
+  "pc4": [
+   "7333"
+  ],
+  "straten": [
+   "Schubertplein"
+  ],
+  "van": "08:30",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/apeldoorn/warenmarkt-apeldoorn-zuid"
+ },
+ {
+  "plaats": "Voorst",
+  "dag": 4,
+  "locatie": "Marktplein, 7391 DE Twello",
+  "pc4": [
+   "7391"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "11:00",
+  "tot": "17:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/twello/weekmarkt-twello"
+ },
+ {
+  "plaats": "Oldebroek",
+  "dag": 4,
+  "locatie": "Lambertusplein, 8096 BE Oldebroek",
+  "pc4": [
+   "8096"
+  ],
+  "straten": [
+   "Lambertusplein"
+  ],
+  "van": "08:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oldebroek/weekmarkt-oldebroek"
+ },
+ {
+  "plaats": "Heerde",
+  "dag": 4,
+  "locatie": "Bonenburgerlaan, 8181 HA Heerde",
+  "pc4": [
+   "8181"
+  ],
+  "straten": [
+   "Bonenburgerlaan"
+  ],
+  "van": "13:00",
+  "tot": "18:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heerde/weekmarkt-heerde"
+ },
+ {
+  "plaats": "Barneveld",
+  "dag": 5,
+  "locatie": "Bunckmanplein, 3781 GG Voorthuizen",
+  "pc4": [
+   "3781"
+  ],
+  "straten": [
+   "Bunckmanplein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/voorthuizen/weekmarkt-voorthuizen"
+ },
+ {
+  "plaats": "Harderwijk",
+  "dag": 5,
+  "locatie": "Klooster, 3841 EN Harderwijk",
+  "pc4": [
+   "3841"
+  ],
+  "straten": [
+   "Klooster"
+  ],
+  "van": "08:30",
+  "tot": "13:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/harderwijk/weekmarkt-klooster-harderwijk"
+ },
+ {
+  "plaats": "Tiel",
+  "dag": 5,
+  "locatie": "Plein, 4001 LG Tiel",
+  "pc4": [
+   "4001"
+  ],
+  "straten": [
+   "Plein"
+  ],
+  "van": "09:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/tiel/weekmarkt-binnenstad-tiel"
+ },
+ {
+  "plaats": "Buren",
+  "dag": 5,
+  "locatie": "Kerkplein, 4021 BH Maurik",
+  "pc4": [
+   "4021"
+  ],
+  "straten": [
+   "Kerkplein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/maurik/weekmarkt-maurik"
+ },
+ {
+  "plaats": "Altena",
+  "dag": 5,
+  "locatie": "Gedempte Haven, 4251 CA Werkendam",
+  "pc4": [
+   "4251"
+  ],
+  "straten": [
+   "Gedempte Haven"
+  ],
+  "van": "08:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/werkendam/weekmarkt-werkendam"
+ },
+ {
+  "plaats": "Bergen op Zoom",
+  "dag": 5,
+  "locatie": "Dorpsstraat, 4661 HS Halsteren",
+  "pc4": [
+   "4661"
+  ],
+  "straten": [
+   "Dorpsstraat"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/halsteren/weekmarkt-halsteren"
+ },
+ {
+  "plaats": "Roosendaal",
+  "dag": 5,
+  "locatie": "Nieuwe Markt, 4701 AK Roosendaal",
+  "pc4": [
+   "4701"
+  ],
+  "straten": [
+   "Nieuwe Markt"
+  ],
+  "van": "09:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/roosendaal/weekmarkt-roosendaal"
+ },
+ {
+  "plaats": "Rucphen",
+  "dag": 5,
+  "locatie": "Emmausplein, 4711 JZ St. Willebrord",
+  "pc4": [
+   "4711"
+  ],
+  "straten": [
+   "Emmausplein"
+  ],
+  "van": "08:30",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/st-willebrord/weekmarkt-st-willebrord"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 5,
+  "locatie": "Dr. Jan Ingenhouszplein, 4814 EH Breda",
+  "pc4": [
+   "4814"
+  ],
+  "straten": [
+   "Dr. Jan Ingenhouszplein"
+  ],
+  "van": "09:30",
+  "tot": "16:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/breda/weekmarkt-dr-jan-ingenhouszplein-breda"
+ },
+ {
+  "plaats": "Breda",
+  "dag": 5,
+  "locatie": "Vijverstraat, 4818 ST Breda",
+  "pc4": [
+   "4818"
+  ],
+  "straten": [
+   "Vijverstraat"
+  ],
+  "van": "09:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/breda/zaterdagmarkt-vijverstraat-breda"
+ },
+ {
+  "plaats": "Oosterhout",
+  "dag": 5,
+  "locatie": "Markt, 4901 EP Oosterhout",
+  "pc4": [
+   "4901"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:30",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oosterhout/weekmarkt-oosterhout-centrum"
+ },
+ {
+  "plaats": "Oosterhout",
+  "dag": 5,
+  "locatie": "Arkendonk, 4907 XT Oosterhout",
+  "pc4": [
+   "4907"
+  ],
+  "straten": [
+   "Arkendonk"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oosterhout/weekmarkt-arkendonk-oosterhout"
+ },
+ {
+  "plaats": "Tilburg",
+  "dag": 5,
+  "locatie": "Stadhuisplein, 5038 TB Tilburg",
+  "pc4": [
+   "5038"
+  ],
+  "straten": [
+   "Stadhuisplein"
+  ],
+  "van": "09:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/tilburg/weekmarkt-binnenstad-tilburg"
+ },
+ {
+  "plaats": "'s-Hertogenbosch",
+  "dag": 5,
+  "locatie": "Markt, 5211 JW 's-Hertogenbosch",
+  "pc4": [
+   "5211"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/s-hertogenbosch/warenmarkt-s-hertogenbosch"
+ },
+ {
+  "plaats": "Boxtel",
+  "dag": 5,
+  "locatie": "Marktplein, 5296 NA Esch",
+  "pc4": [
+   "5296"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "09:00",
+  "tot": "12:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/esch/weekmarkt-esch"
+ },
+ {
+  "plaats": "Zaltbommel",
+  "dag": 5,
+  "locatie": "Markt, 5301 AL Zaltbommel",
+  "pc4": [
+   "5301"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/zaltbommel/weekmarkt-zaltbommel"
+ },
+ {
+  "plaats": "Oss",
+  "dag": 5,
+  "locatie": "Terwaenen, 5341 DJ Oss",
+  "pc4": [
+   "5341"
+  ],
+  "straten": [
+   "Terwaenen"
+  ],
+  "van": "08:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/oss/weekmarkt-oss"
+ },
+ {
+  "plaats": "Maashorst",
+  "dag": 5,
+  "locatie": "Europaplein, 5374 BM Schaijk",
+  "pc4": [
+   "5374"
+  ],
+  "straten": [
+   "Europaplein"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/schaijk/weekmarkt-schaijk"
+ },
+ {
+  "plaats": "Meierijstad",
+  "dag": 5,
+  "locatie": "Markt, 5482 NE Schijndel",
+  "pc4": [
+   "5482"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "10:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/schijndel/weekmarkt-schijndel"
+ },
+ {
+  "plaats": "Eersel",
+  "dag": 5,
+  "locatie": "10 Decemberplein, 5521 AW Eersel",
+  "pc4": [
+   "5521"
+  ],
+  "straten": [
+   "10 Decemberplein"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/eersel/weekmarkt-eersel"
+ },
+ {
+  "plaats": "Venlo",
+  "dag": 5,
+  "locatie": "Monseigneur Nolensplein, 5911 GG Venlo",
+  "pc4": [
+   "5911"
+  ],
+  "straten": [
+   "Monseigneur Nolensplein"
+  ],
+  "van": "08:00",
+  "tot": "15:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/venlo/zaterdagmarkt-venlo"
+ },
+ {
+  "plaats": "Venlo",
+  "dag": 5,
+  "locatie": "Wilhelminaplein, 5931 NX Tegelen",
+  "pc4": [
+   "5931"
+  ],
+  "straten": [
+   "Wilhelminaplein"
+  ],
+  "van": "09:00",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/tegelen/weekmarkt-tegelen"
+ },
+ {
+  "plaats": "Weert",
+  "dag": 5,
+  "locatie": "Nieuwe Markt, 6001 EL Weert",
+  "pc4": [
+   "6001"
+  ],
+  "straten": [
+   "Nieuwe Markt"
+  ],
+  "van": "09:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/weert/weekmarkt-weert"
+ },
+ {
+  "plaats": "Roermond",
+  "dag": 5,
+  "locatie": "Markt, 6041 EM Roermond",
+  "pc4": [
+   "6041"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:30",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/roermond/zaterdagmarkt-roermond"
+ },
+ {
+  "plaats": "Roerdalen",
+  "dag": 5,
+  "locatie": "Markt, 6063 AC Vlodrop",
+  "pc4": [
+   "6063"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "10:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/vlodrop/weekmarkt-vlodrop"
+ },
+ {
+  "plaats": "Sittard-Geleen",
+  "dag": 5,
+  "locatie": "Markt, 6131 EK Sittard",
+  "pc4": [
+   "6131"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/sittard/versmarkt-sittard"
+ },
+ {
+  "plaats": "Sittard-Geleen",
+  "dag": 5,
+  "locatie": "Markt, 6161 GN Geleen",
+  "pc4": [
+   "6161"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "10:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/geleen/weekmarkt-geleen"
+ },
+ {
+  "plaats": "Heerlen",
+  "dag": 5,
+  "locatie": "Bongerd / Promenade, 6411 JM Heerlen",
+  "pc4": [
+   "6411"
+  ],
+  "straten": [
+   "Bongerd / Promenade"
+  ],
+  "van": "09:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/heerlen/weekmarkt-heerlen-centrum"
+ },
+ {
+  "plaats": "Brunssum",
+  "dag": 5,
+  "locatie": "Kerkstraat, 6441 BA Brunssum",
+  "pc4": [
+   "6441"
+  ],
+  "straten": [
+   "Kerkstraat"
+  ],
+  "van": "08:00",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/brunssum/weekmarkt-brunssum"
+ },
+ {
+  "plaats": "Kerkrade",
+  "dag": 5,
+  "locatie": "Terbruggen, 6471 JS Eygelshoven",
+  "pc4": [
+   "6471"
+  ],
+  "straten": [
+   "Terbruggen"
+  ],
+  "van": "08:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/eygelshoven/weekmarkt-eygelshoven"
+ },
+ {
+  "plaats": "Nijmegen",
+  "dag": 5,
+  "locatie": "Grote Markt, 6511 KA Nijmegen",
+  "pc4": [
+   "6511"
+  ],
+  "straten": [
+   "Grote Markt"
+  ],
+  "van": "08:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nijmegen/warenmarkt-grote-markt-nijmegen"
+ },
+ {
+  "plaats": "Nijmegen",
+  "dag": 5,
+  "locatie": "Kelfkensbos, 6511 TA Nijmegen",
+  "pc4": [
+   "6511"
+  ],
+  "straten": [
+   "Kelfkensbos"
+  ],
+  "van": "08:30",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/nijmegen/warenmarkt-kelfkensbos-nijmegen"
+ },
+ {
+  "plaats": "Gennep",
+  "dag": 5,
+  "locatie": "Jan Lindersplein, Gennep",
+  "pc4": [
+   "6591"
+  ],
+  "straten": [
+   "Jan Lindersplein"
+  ],
+  "van": "08:30",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/gennep/weekmarkt-gennep"
+ },
+ {
+  "plaats": "Wageningen",
+  "dag": 5,
+  "locatie": "Markt, 6701 CZ Wageningen (streekmarkt)",
+  "pc4": [
+   "6701"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "09:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wageningen/streekmarkt-wageningen"
+ },
+ {
+  "plaats": "Wageningen",
+  "dag": 5,
+  "locatie": "Markt, 6701 CZ Wageningen",
+  "pc4": [
+   "6701"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/wageningen/weekmarkt-wageningen"
+ },
+ {
+  "plaats": "Ede",
+  "dag": 5,
+  "locatie": "Marktplein, 6711 AW Ede",
+  "pc4": [
+   "6711"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "08:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/ede/weekmarkt-ede-centrum"
+ },
+ {
+  "plaats": "Arnhem",
+  "dag": 5,
+  "locatie": "Kerkplein, 6811 EA Arnhem",
+  "pc4": [
+   "6811"
+  ],
+  "straten": [
+   "Kerkplein"
+  ],
+  "van": "09:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/arnhem/weekmarkt-kerkplein-arnhem"
+ },
+ {
+  "plaats": "Rheden",
+  "dag": 5,
+  "locatie": "Dorpsplein, 6991 DK Rheden",
+  "pc4": [
+   "6991"
+  ],
+  "straten": [
+   "Dorpsplein"
+  ],
+  "van": "08:00",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/rheden/weekmarkt-rheden"
+ },
+ {
+  "plaats": "Doetinchem",
+  "dag": 5,
+  "locatie": "Tjalmastraat, 7001 EX Doetinchem",
+  "pc4": [
+   "7001"
+  ],
+  "straten": [
+   "Tjalmastraat"
+  ],
+  "van": "09:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/doetinchem/zaterdagmarkt-doetinchem"
+ },
+ {
+  "plaats": "Oude IJsselstreek",
+  "dag": 5,
+  "locatie": "J F Kennedyplein, 7071 BT Ulft",
+  "pc4": [
+   "7071"
+  ],
+  "straten": [
+   "J F Kennedyplein"
+  ],
+  "van": "09:00",
+  "tot": "14:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/ulft/weekmarkt-ulft"
+ },
+ {
+  "plaats": "Winterswijk",
+  "pc4": [
+   "7101"
+  ],
+  "dag": 5,
+  "locatie": "Markt, Winterswijk",
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "16:00",
+  "url": "https://markt-winterswijk.nl/openingstijden/",
+  "bron": "markt-winterswijk.nl",
+  "zomer": [
+   4,
+   9,
+   "17:00"
+  ]
+ },
+ {
+  "plaats": "Oost Gelre",
+  "dag": 5,
+  "locatie": "Korte Rapenburgsestraat, 7131 DE Lichtenvoorde",
+  "pc4": [
+   "7131"
+  ],
+  "straten": [
+   "Korte Rapenburgsestraat"
+  ],
+  "van": "08:00",
+  "tot": "12:30",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/lichtenvoorde/weekmarkt-lichtenvoorde"
+ },
+ {
+  "plaats": "Zutphen",
+  "dag": 5,
+  "locatie": "Zaadmarkt, 7201 DD Zutphen",
+  "pc4": [
+   "7201"
+  ],
+  "straten": [
+   "Zaadmarkt"
+  ],
+  "van": "08:00",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/zutphen/weekmarkt-zutphen"
+ },
+ {
+  "plaats": "Lochem",
+  "dag": 5,
+  "locatie": "Markt, 7241 AA Lochem",
+  "pc4": [
+   "7241"
+  ],
+  "straten": [
+   "Markt"
+  ],
+  "van": "08:00",
+  "tot": "13:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/lochem/biologische-markt-lochem"
+ },
+ {
+  "plaats": "Apeldoorn",
+  "dag": 5,
+  "locatie": "Marktplein, 7311 LR Apeldoorn",
+  "pc4": [
+   "7311"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "08:30",
+  "tot": "17:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/apeldoorn/warenmarkt-binnenstad-apeldoorn"
+ },
+ {
+  "plaats": "Elburg",
+  "dag": 5,
+  "locatie": "Centrumplein, 8084 AZ 't Harde",
+  "pc4": [
+   "8084"
+  ],
+  "straten": [
+   "Centrumplein"
+  ],
+  "van": "",
+  "tot": "",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/t-harde/weekmarkt-t-harde"
+ },
+ {
+  "plaats": "Epe",
+  "dag": 5,
+  "locatie": "Marktplein, 8161 EE Epe",
+  "pc4": [
+   "8161"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "08:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/epe/zaterdagmarkt-epe"
+ },
+ {
+  "plaats": "Epe",
+  "dag": 5,
+  "locatie": "Marktplein, 8171 CJ Vaassen",
+  "pc4": [
+   "8171"
+  ],
+  "straten": [
+   "Marktplein"
+  ],
+  "van": "08:00",
+  "tot": "16:00",
+  "bron": "Markt-agenda.nl",
+  "url": "https://markt-agenda.nl/nl/vaassen/weekmarkt-vaassen"
+ }
+]
