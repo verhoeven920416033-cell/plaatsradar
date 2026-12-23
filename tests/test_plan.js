@@ -206,3 +206,19 @@ assert.deepEqual(s.map(r => [r.pc4, r.samen, r.diensten.GROEP_A, r.diensten.GROE
  ctx.D.plaatsen=[{naam:"Teststad",provincie:"Limburg"}];markt.plaats="Teststad";ctx.D.postcodeboek={"1234":{Teststad:"ABCD"}};
  for(const [q,ok] of [["1234 AB",true],["1234BC",false],["1234",true],["Teststad",true]]){velden["#marktZoek"].value=q;require("vm").runInNewContext(code+";briefing()",ctx);assert.strictEqual(velden["#brief"].innerHTML.includes("TEST1"),ok);}
 }
+{
+ const dag="2026-12-25", nu=Date.parse("2026-12-23T09:00:00Z");
+ const st={klant:"TEST",pc4:"1234",postcode:"1234 AB",straat:"Voorstraat",nr:"1",tijd:"22:00"};
+ const x={start:dag+"T10:00",eind:dag+"T12:00",bron_type:"Marktrooster",pc4:["1234"],wegvak:["Voorstraat"],titel:"Markt"};
+ const d={gegenereerd:new Date(nu).toISOString(),horizon_dagen:30,postcodeboek:{"1234":{Test:"AB"}},status:{ndw:{ok:true},postcodes:{ok:true},markten:{ok:true},gemeenteblad:{Test:{ok:true}}},items:[x]};
+ const advies=(s=st,t=nu)=>K.dagControle({stops:[s]},d,dag,t)[1]?.[0];
+ assert.equal(advies(),"NIET PLANNEN");
+ assert.equal(advies({...st,straat:"Zijstraat"}),"VASTHOUDEN");
+ assert.equal(advies({...st,datum:"2026-12-26"}),undefined);
+ x.open_weg=true;assert.equal(advies(),"VASTHOUDEN");
+ d.items=[{start:dag,pc4:["1234"],titel:"Voorstraat afgesloten"}];
+ assert.equal(advies(),"NIET PLANNEN");
+ d.items=[];assert.equal(advies(),undefined);
+ assert.equal(advies(st,nu+3600001),"VASTHOUDEN");
+ assert.equal(advies({...st,straat:""}),"VASTHOUDEN");
+}

@@ -47,6 +47,7 @@ jobs:
       - name: Data ophalen (NDW + Gemeenteblad + markten)
         run: |
           python3 scripts/ophalen.py
+          node scripts/marktboek.js
           python3 scripts/offline.py
           node tests/test_paginas.js   # ook de werk-pc-bestanden controleren
 

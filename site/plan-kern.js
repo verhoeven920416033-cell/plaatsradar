@@ -341,5 +341,42 @@ function tijdControle(st, open, google) {
   return uit;
 }
 
-return {DAGEN, KORT, maakFilter, tijdVan, leesOpeningstijden, tijdControle, googleDagen, leesGeogroepen, leesOptimiserPlan, ritKolommen, waarschijnlijkeKop, klantHinder, straatKern, planDag, synchronisatie, weekdag, actief};
+// Hele actieve import, onafhankelijk van de zichtbare filters. Geen vrijgave afleiden uit afwezigheid van meldingen.
+function dagControle(g,d,dag,nu=Date.now()){
+  const kop=["Advies","Rijdag","Transportcode","Rit","Postcode","Straat","Nummer","Plaats","Reden","Bron"];
+  const norm=s=>straatKern(s).trim().replace(/^sint /,"st ").replace(/ /g,"");
+  const per=new Map(), redenen=[];
+  const leeftijd=nu-Date.parse(d.gegenereerd);
+  if(!Number.isFinite(leeftijd)||leeftijd>3600000||leeftijd< -300000)redenen.push("Ververs de gegevens");
+  const delta=(Date.parse(dag)-Date.parse(String(d.gegenereerd).slice(0,10)))/86400000;
+  if(!(delta>=0&&delta<=d.horizon_dagen))redenen.push("Buiten datumbereik");
+  if(!d.status?.ndw?.ok||!d.status?.postcodes?.ok||!d.status?.markten?.ok||!d.status?.gemeenteblad||Object.values(d.status.gemeenteblad).some(v=>!v.ok))redenen.push("Broncontrole onvolledig");
+  for(const x of d.items){
+    if(x.fiets||!actief(x,dag))continue;
+    if(x.bron_type!=="Marktrooster"&&!/dicht|afsluit|afgesloten|geslotenverklaring|stremming/i.test([x.label,x.titel,x.toelichting].join(" "))&&x.hinder!=="hoog")continue;
+    for(const c of x.pc4||[]){if(!per.has(c))per.set(c,[]);per.get(c).push(x)}
+  }
+  const rijen=[];
+  for(const s of g?.stops||[]){
+    if(s.datum&&s.datum!==dag)continue;
+    const r=[...redenen],urls=new Set(),straat=norm(s.straat);
+    let blok=false;
+    const pc=String(s.postcode||"").replace(/\s/g,"").toUpperCase();
+    const ns=Object.values(d.postcodeboek?.[s.pc4]||{});
+    if(!straat||!s.nr||!s.klant||!ns.some(v=>v.match(/../g)?.includes(pc.slice(4)))||pc.slice(0,4)!==s.pc4)r.push("Controleer adres of klantcode");
+    for(const x of per.get(s.pc4)||[]){
+      const markt=x.bron_type==="Marktrooster";
+      const exact=straat&&(markt?[...(x.straten||[]),...(x.wegvak||[])].some(t=>norm(t)===straat):
+        /dicht|afsluit|afgesloten|geslotenverklaring|stremming/i.test(x.label+" "+x.titel)&&straatKern(x.titel+" "+(x.locatie||"")).includes(straatKern(s.straat)));
+      if(exact&&!x.open_weg)blok=true;
+      r.push([exact?"Straat":"Gebied",x.titel,x.afsluituren,x.toegang].filter(Boolean).join(" · "));
+      if(x.besluit||x.url)urls.add(x.besluit||x.url);
+    }
+    if(r.length)rijen.push([blok?"NIET PLANNEN":"VASTHOUDEN",dag,s.klant,s.rit,s.postcode,s.straat,s.nr,s.plaats,r.join(" | "),[...urls].join(" ")]);
+  }
+  for(const f of g?.fout||[])rijen.push(["VASTHOUDEN",dag,"","","","","","",String(f),""]);
+  return [kop,...rijen.sort((a,b)=>a[0].localeCompare(b[0]))];
+}
+
+return {dagControle,DAGEN, KORT, maakFilter, tijdVan, leesOpeningstijden, tijdControle, googleDagen, leesGeogroepen, leesOptimiserPlan, ritKolommen, waarschijnlijkeKop, klantHinder, straatKern, planDag, synchronisatie, weekdag, actief};
 });
