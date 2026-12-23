@@ -342,18 +342,23 @@ function tijdControle(st, open, google) {
 }
 
 // Hele actieve import, onafhankelijk van de zichtbare filters. Geen vrijgave afleiden uit afwezigheid van meldingen.
-function dagControle(g,d,dag,nu=Date.now()){
+function dagControle(g,d,dag,nu=Date.now(),open,google){
   const kop=["Advies","Rijdag","Transportcode","Rit","Postcode","Straat","Nummer","Plaats","Reden","Bron"];
   const norm=s=>straatKern(s).trim().replace(/^sint /,"st ").replace(/ /g,"");
-  const per=new Map(), redenen=[];
+  const per=new Map(), zonder=new Map(), redenen=[];
   const leeftijd=nu-Date.parse(d.gegenereerd);
   if(!Number.isFinite(leeftijd)||leeftijd>3600000||leeftijd< -300000)redenen.push("Ververs de gegevens");
   const delta=(Date.parse(dag)-Date.parse(String(d.gegenereerd).slice(0,10)))/86400000;
   if(!(delta>=0&&delta<=d.horizon_dagen))redenen.push("Buiten datumbereik");
   if(!d.status?.ndw?.ok||!d.status?.postcodes?.ok||!d.status?.markten?.ok||!d.status?.gemeenteblad||Object.values(d.status.gemeenteblad).some(v=>!v.ok))redenen.push("Broncontrole onvolledig");
+  if(d.status?.marktarchief?.ok===false)redenen.push("Archiefcontrole mislukt");
   for(const x of d.items){
     if(x.fiets||!actief(x,dag))continue;
     if(x.bron_type!=="Marktrooster"&&!/dicht|afsluit|afgesloten|geslotenverklaring|stremming/i.test([x.label,x.titel,x.toelichting].join(" "))&&x.hinder!=="hoog")continue;
+    if(!x.pc4?.length&&x.plaats){
+      if(!zonder.has(x.plaats))zonder.set(x.plaats,[]);
+      zonder.get(x.plaats).push(x);
+    }
     for(const c of x.pc4||[]){if(!per.has(c))per.set(c,[]);per.get(c).push(x)}
   }
   const rijen=[];
@@ -364,7 +369,14 @@ function dagControle(g,d,dag,nu=Date.now()){
     const pc=String(s.postcode||"").replace(/\s/g,"").toUpperCase();
     const ns=Object.values(d.postcodeboek?.[s.pc4]||{});
     if(!straat||!s.nr||!s.klant||!ns.some(v=>v.match(/../g)?.includes(pc.slice(4)))||pc.slice(0,4)!==s.pc4)r.push("Controleer adres of klantcode");
-    for(const x of per.get(s.pc4)||[]){
+    for(const t of tijdControle({...s,wd:weekdag(dag)},open,google)){
+      if(t.soort==="info")continue;
+      if(t.soort==="dicht"||t.soort==="g-dicht")blok=true;
+      r.push(t.tekst);
+    }
+    const lokaal=Object.keys(d.postcodeboek?.[s.pc4]||{}).flatMap(n=>zonder.get(n)||[])
+      .filter(x=>straat&&straatKern(x.titel+" "+(x.locatie||"")).includes(straatKern(s.straat)));
+    for(const x of [...(per.get(s.pc4)||[]),...lokaal]){
       const markt=x.bron_type==="Marktrooster";
       const exact=straat&&(markt?[...(x.straten||[]),...(x.wegvak||[])].some(t=>norm(t)===straat):
         /dicht|afsluit|afgesloten|geslotenverklaring|stremming/i.test(x.label+" "+x.titel)&&straatKern(x.titel+" "+(x.locatie||"")).includes(straatKern(s.straat)));
@@ -378,5 +390,14 @@ function dagControle(g,d,dag,nu=Date.now()){
   return [kop,...rijen.sort((a,b)=>a[0].localeCompare(b[0]))];
 }
 
-return {dagControle,DAGEN, KORT, maakFilter, tijdVan, leesOpeningstijden, tijdControle, googleDagen, leesGeogroepen, leesOptimiserPlan, ritKolommen, waarschijnlijkeKop, klantHinder, straatKern, planDag, synchronisatie, weekdag, actief};
+// Houd ook andere stops van dezelfde transportcode tegen als één adres onzeker is.
+function werkLijst(g,d,dag,nu=Date.now(),open,google){
+  const controle=dagControle(g,d,dag,nu,open,google).slice(1);
+  const code=s=>String(s||"").trim().toUpperCase();
+  const uitgesloten=new Set(controle.map(r=>code(r[2])));
+  if(!d.status?.marktarchief?.ok||!g?.stops?.length||g.fout?.length||g.overgeslagen?.length||!d?.plaatsen?.length||
+    !d.plaatsen.every(p=>d.status?.gemeenteblad?.[p.naam]?.ok)||!d.items?.length)return [];
+  return g.stops.filter(s=>(!s.datum||s.datum===dag)&&code(s.klant)&&!uitgesloten.has(code(s.klant)));
+}
+return {werkLijst,dagControle,DAGEN, KORT, maakFilter, tijdVan, leesOpeningstijden, tijdControle, googleDagen, leesGeogroepen, leesOptimiserPlan, ritKolommen, waarschijnlijkeKop, klantHinder, straatKern, planDag, synchronisatie, weekdag, actief};
 });

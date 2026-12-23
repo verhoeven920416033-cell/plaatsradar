@@ -10,4 +10,7 @@ for(const x of regels){
  for(const pc of x.pc4)rijen.push([dag,K.DAGEN[K.weekdag(dag)],pc,x.plaats,provincie.get(x.plaats),x.locatie,x.tijd,x.straten.join(" / "),(x.wegvak||[]).join(" / "),x.afsluituren||"",x.open_weg?"VASTHOUDEN":"NIET PLANNEN",x.toegang||"Markt volgens rooster, toegang verifiëren",x.url||x.bron,x.besluit||""]);
 }
 const uitleg=[["Gebruik","Geogrouping"],["Peildatum",d.gegenereerd],["Straat of wegvak","Hele dag niet inplannen bij overeenkomst. Controleer het precieze wegvak."],["Alleen PC4","Vasthouden totdat toegang is gecontroleerd. Nooit het hele gebied afkeuren op basis van PC4."],["Onzekerheid","Geen melding is geen vrijgave. Controleer ook feestdagen, aanrijroutes en latere besluiten."],["Reikwijdte","Deze lijst bevat openbare markten, geen klanten of actuele wegwerkzaamheden. Gebruik Planning voor de klantcontrole."]];
-X.schrijf([{naam:"Marktdagen",rijen},{naam:"Gebruik",rijen:uitleg}]).arrayBuffer().then(buf=>fs.writeFileSync("site/Marktdagen.xlsx",Buffer.from(buf)));
+const archief=d.status.marktarchief;
+const signalen=[["Gemeente","Publicatie","Historisch signaal · geldigheid controleren","Bron"],...(archief?.selectie||[]).map(([g,datum,titel,id])=>[g,datum,titel,"https://zoek.officielebekendmakingen.nl/"+id+".html"])];
+uitleg.push(["Archief",archief?.ok?"Titelcontrole weekmarkt en weekmarkten sinds 2015. Ook verlopen besluiten. Niet elk signaal is een blokkade.":"Archiefcontrole onvolledig. Controleer besluiten bij de gemeente."]);
+X.schrijf([{naam:"Marktdagen",rijen},{naam:"Gebruik",rijen:uitleg},{naam:"Archiefsignalen",rijen:signalen}]).arrayBuffer().then(buf=>fs.writeFileSync("site/Marktdagen.xlsx",Buffer.from(buf)));

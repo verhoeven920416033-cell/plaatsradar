@@ -222,3 +222,16 @@ assert.deepEqual(s.map(r => [r.pc4, r.samen, r.diensten.GROEP_A, r.diensten.GROE
  assert.equal(advies(st,nu+3600001),"VASTHOUDEN");
  assert.equal(advies({...st,straat:""}),"VASTHOUDEN");
 }
+{
+ const dag="2026-12-23",nu=Date.parse(dag+"T11:00Z");
+ const s={klant:"A",straat:"Plein",nr:"1",pc4:"1234",postcode:"1234 AB",datum:dag};
+ const b={...s,klant:"B",pc4:"3333",postcode:"3333 AA",straat:"Kerkstraat"};
+ const g={stops:[s,b,{...b,klant:"A"}]};
+ const d={plaatsen:[{naam:"Test"}],items:[{start:dag,pc4:["1234"],titel:"Plein afgesloten"}],gegenereerd:new Date(nu).toISOString(),horizon_dagen:30,postcodeboek:{"1234":{Test:"AB"},"3333":{Test:"AA"}},status:{marktarchief:{ok:true},ndw:{ok:true},postcodes:{ok:true},markten:{ok:true},gemeenteblad:{Test:{ok:true}}}};
+ assert.deepStrictEqual(K.werkLijst(g,d,dag,nu),[b]);
+ assert.deepStrictEqual(K.werkLijst(g,d,dag,nu,new Map([["B",{2:null}]])),[]);
+ assert.deepStrictEqual(K.werkLijst(g,d,dag,nu+3600001),[]);
+ assert.deepStrictEqual(K.werkLijst({...g,fout:["onbekend"]},d,dag,nu),[]);
+ d.items.push({start:dag,plaats:"Test",titel:"Kerkstraat afgesloten"});
+ assert.deepStrictEqual(K.werkLijst(g,d,dag,nu),[]);
+}

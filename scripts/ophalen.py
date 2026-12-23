@@ -824,15 +824,48 @@ def fetch_gmb(gemeenten, today: dt.date, horizon_end: dt.date, cache: Cache, sta
 
 # ---------------------------------------------------------------- markten
 # Regelmaat van een markt is geen bewijs dat een verkeersbesluit nog geldt.
+def marktarchief(cache, plaatsen, nu):
+    """Zoek landelijk op titel. Alleen signalen voor beoordeling, geen automatisch terugkerende afsluitingen."""
+    vorig = cache.d.get("marktarchief", {})
+    if vorig and nu - vorig["t"] < 86400:
+        return vorig
+    try:
+        query = ('c.product-area="officielepublicaties" AND w.organisatietype="gemeente" '
+                 'AND dt.available>=2015-01-01 AND dt.title any "weekmarkt weekmarkten" sortBy dt.available/sort.descending')
+        totaal, diag, recs = sru_alles(query, 200, 30)
+        if diag or not totaal or len(recs) != totaal or len({r.get("identifier") for r in recs}) != totaal:
+            raise ValueError("onvolledige resultaten")
+        regio = {p["naam"] for p in plaatsen}
+        hits = [r for r in recs if r.get("creator") in regio]
+        selectie = [[r["creator"],r.get("available","")[:10],r["title"],r["identifier"]] for r in hits
+                    if re.search(r"verkeer|afsluit|parkeer|gesloten|verplaats|intrekk|opheff|wijzig",r.get("title",""),re.I)
+                    and re.fullmatch(r"(?:gmb|stcrt)-[0-9-]+",r["identifier"])]
+        cache.d["marktarchief"] = dict(t=nu, ok=True, totaal=totaal, regio=len(hits), selectie=selectie)
+        return cache.d["marktarchief"]
+    except Exception as e:
+        log("Archiefcontrole mislukt", str(e)[:100])
+        return {**vorig, "ok":False}
+
+
 def markt_toegang(m, d):
     k = (m["pc4"][0], m["dag"]) if m.get("pc4") else None
     regels = {
+        ("5683", 5): ("Raadhuisplein", "05:00–14:30", "Besluit 2017, marktterrein rondom gemeentehuis", "stcrt-2017-14370"),
+        ("5126", 4): ("Nieuwstraat", "04:30–14:00", "Ter hoogte van de supermarkt, parkeerverbod vanaf 00:00", "gmb-2023-77109"),
+        ("5301", 5): ("Markt", "05:00–19:30", "Gewijzigde begintijd zaterdag", "gmb-2025-245250"),
+        ("5301", 1): ("Gamerschestraat|Markt", "", "Markt ook tussen Karstraat en Markt, controleer toegang", "gmb-2025-245250"),
         ("5296", 5): ("Marktplein", "02:00–13:00", "Besluit 2025, alleen voetgangers", "gmb-2025-376593"),
         ("5921", 4): ("Kloosterstraat|Antoniusplein|Pepijnstraat|1e Graaf van Loonstraat", "09:00–23:00", "Besluit 2019, delen van deze straten. Controleer het wegvak", "stcrt-2019-25488"),
         ("6651", 4): ("Markt", "12:00–19:00", "Besluit 2018, gedeeltelijke afsluiting", "stcrt-2018-69066"),
     }
     if k == ("5541", 4) and d.isoformat() in ("2026-11-27","2026-12-04","2026-12-11","2026-12-18","2027-01-08"):
         regels[k] = ("Wilhelminalaan", "06:00–18:00", "Tijdelijk wegvak. Besluit vermeldt ook 08:00 als start, controle nodig", "gmb-2026-556760")
+    if k == ("6231", 3) and d >= dt.date(2026,10,1):
+        regels[k] = ("Beekstraat","05:00–17:00","Tijdelijk tussen Gasthuisstraat en Kuileneindestraat/Kruisstraat. Controleer einddatum","gmb-2026-303449")
+    if k == ("4941", 1):
+        return dict(toegang="Parkeerverbod Heereplein 08:00–18:00. Geen bewezen wegafsluiting.",besluit="https://zoek.officielebekendmakingen.nl/gmb-2026-589546.html")
+    if k == ("6901", 4) and d == dt.date(2027,2,5):
+        return dict(toegang="Verplaatst. Parkeerverbod 06:00–20:00 op parkeerterrein Oude Doesburgseweg",besluit="https://zoek.officielebekendmakingen.nl/gmb-2026-594615.html")
     if k in regels:
         straten, tijd, tekst, besluit = regels[k]
         return dict(wegvak=straten.split("|"), afsluituren=tijd, toegang=tekst,
@@ -840,9 +873,6 @@ def markt_toegang(m, d):
     if k == ("5671", 0):
         return dict(toegang="Gemeente meldt dat Park open blijft. Controleer toegang bij de kiosk.",
                     besluit="https://www.nuenen.nl/winkelen-koopzondagen-en-markt", open_weg=True)
-    if k == ("5683", 5):
-        return dict(toegang="Parkeerplaatsen bij Raadhuisplein vanaf 05:00 vrijhouden. Geen bewezen wegafsluiting.",
-                    besluit="https://www.gemeentebest.nl/winkelen", controleweg=["Raadhuisplein"])
     if m.get("historisch"):
         return dict(historisch=True, toegang="Eerdere marktdag, actuele situatie onbevestigd")
     return {}
@@ -856,6 +886,10 @@ def build_markets(cfg, today: dt.date, horizon_end: dt.date):
             if "pariteit2027" in m and d.isocalendar().week % 2 != (m["pariteit2027"] ^ int(d.year < 2027)):
                 continue
             if d.weekday() == m["dag"] and d.isoformat() not in m.get("vervalt", []):
+                if m.get("pc4")==["6231"] and d>=dt.date(2026,10,1):
+                    m = dict(m, locatie="Beekstraat, Meerssen", straten=["Beekstraat"],bron="Gemeente Meerssen",url="https://www.meerssen.nl/projecten-en-themas/project/weekmarkt-en-minimarkt")
+                if m.get("pc4")==["6901"] and d==dt.date(2027,2,5) and "Raadhuisplein" in m["locatie"]:
+                    m = dict(m, locatie="Parkeerterrein Oude Doesburgseweg, Zevenaar",straten=["Oude Doesburgseweg"],bron="Gemeente Zevenaar",url="https://zoek.officielebekendmakingen.nl/gmb-2026-594615.html")
                 eind = m["tot"]
                 zomer = m.get("zomer")
                 if zomer and zomer[0] <= d.month <= zomer[1]:
@@ -1216,6 +1250,8 @@ def main():
         items += fetch_gmb(plaatsen, today, horizon_end, cache, status["gemeenteblad"])
 
     # 3. Markten
+    if not a.geen_gemeenteblad:
+        status["marktarchief"] = marktarchief(cache, plaatsen, time.time())
     items += build_markets(cfg, today, horizon_end)
 
     # 4. Postcodegebieden
