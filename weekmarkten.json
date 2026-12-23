@@ -474,6 +474,22 @@
   "url": "https://markt-agenda.nl/nl/volkel/minimarkt-volkel"
  },
  {
+  "plaats": "Boekel",
+  "pc4": [
+   "5427"
+  ],
+  "dag": 1,
+  "straten": [
+   "Sint Agathaplein"
+  ],
+  "locatie": "Sint Agathaplein, Boekel",
+  "van": "",
+  "tot": "",
+  "bron": "Historische marktdag",
+  "url": "https://evenementen.nl/events/weekmarkt-boekel-dinsdag-boekel-2026-07-07",
+  "historisch": true
+ },
+ {
   "plaats": "Bladel",
   "dag": 1,
   "locatie": "Markt, 5527 EN Hapert",
@@ -3814,6 +3830,22 @@
   "tot": "17:30",
   "bron": "Markt-agenda.nl",
   "url": "https://markt-agenda.nl/nl/nuth/weekmarkt-nuth"
+ },
+ {
+  "plaats": "Simpelveld",
+  "pc4": [
+   "6369"
+  ],
+  "dag": 4,
+  "straten": [
+   "Markt"
+  ],
+  "locatie": "Markt, Simpelveld",
+  "van": "",
+  "tot": "",
+  "bron": "Historische marktdag",
+  "url": "https://fliphtml5.com/ywzjo/Troebadoer-47-2026/",
+  "historisch": true
  },
  {
   "plaats": "Landgraaf",

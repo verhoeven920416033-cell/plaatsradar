@@ -823,6 +823,31 @@ def fetch_gmb(gemeenten, today: dt.date, horizon_end: dt.date, cache: Cache, sta
 
 
 # ---------------------------------------------------------------- markten
+# Regelmaat van een markt is geen bewijs dat een verkeersbesluit nog geldt.
+def markt_toegang(m, d):
+    k = (m["pc4"][0], m["dag"]) if m.get("pc4") else None
+    regels = {
+        ("5296", 5): ("Marktplein", "02:00–13:00", "Besluit 2025, alleen voetgangers", "gmb-2025-376593"),
+        ("5921", 4): ("Kloosterstraat|Antoniusplein|Pepijnstraat|1e Graaf van Loonstraat", "09:00–23:00", "Besluit 2019, delen van deze straten. Controleer het wegvak", "stcrt-2019-25488"),
+        ("6651", 4): ("Markt", "12:00–19:00", "Besluit 2018, gedeeltelijke afsluiting", "stcrt-2018-69066"),
+    }
+    if k == ("5541", 4) and d.isoformat() in ("2026-11-27","2026-12-04","2026-12-11","2026-12-18","2027-01-08"):
+        regels[k] = ("Wilhelminalaan", "06:00–18:00", "Tijdelijk wegvak. Besluit vermeldt ook 08:00 als start, controle nodig", "gmb-2026-556760")
+    if k in regels:
+        straten, tijd, tekst, besluit = regels[k]
+        return dict(wegvak=straten.split("|"), afsluituren=tijd, toegang=tekst,
+                    besluit="https://zoek.officielebekendmakingen.nl/" + besluit + ".html")
+    if k == ("5671", 0):
+        return dict(toegang="Gemeente meldt dat Park open blijft. Controleer toegang bij de kiosk.",
+                    besluit="https://www.nuenen.nl/winkelen-koopzondagen-en-markt", open_weg=True)
+    if k == ("5683", 5):
+        return dict(toegang="Parkeerplaatsen bij Raadhuisplein vanaf 05:00 vrijhouden. Geen bewezen wegafsluiting.",
+                    besluit="https://www.gemeentebest.nl/winkelen", controleweg=["Raadhuisplein"])
+    if m.get("historisch"):
+        return dict(historisch=True, toegang="Eerdere marktdag, actuele situatie onbevestigd")
+    return {}
+
+
 def build_markets(cfg, today: dt.date, horizon_end: dt.date):
     items = []
     d = today
@@ -837,7 +862,9 @@ def build_markets(cfg, today: dt.date, horizon_end: dt.date):
                     eind = zomer[2]
                 items.append({
                     "id": f"markt-{m['plaats']}-{m['locatie']}-{d.isoformat()}", "plaats": m["plaats"], "cat": "markt",
-                    "label": "Weekmarkt", "titel": f"Weekmarkt {m['locatie']}", "locatie": m["locatie"],
+                    **markt_toegang(m, d),
+                    "label": "Historische marktdag" if m.get("historisch") else "Weekmarkt",
+                    "titel": ("Mogelijke weekmarkt " if m.get("historisch") else "Weekmarkt ") + m["locatie"], "locatie": m["locatie"],
                     "start": f"{d.isoformat()}T{m['van'] or '00:00'}", "eind": f"{d.isoformat()}T{eind or '23:59'}",
                     "tijd": f"{m['van']}–{eind}" if eind else "Tijden controleren", "hinder": "middel" if "entrum" in m["locatie"] else "laag",
                     "snelweg": False, "toelichting": "", "dag": DAGEN[m["dag"]],

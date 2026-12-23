@@ -73,3 +73,7 @@ assert all(x['start'] < x['eind'] for x in items)
 for n,date in [('Asten','2027-01-13'),('Someren','2027-01-06')]:
     assert next(x['start'][:10] for x in items if x['plaats']==n and x['start'].startswith('2027'))==date
 print('Regiomarkten OK')
+assert O.markt_toegang({"pc4":["5541"],"dag":4},dt.date(2027,1,8))["wegvak"]==["Wilhelminalaan"]
+assert not O.markt_toegang({"pc4":["5541"],"dag":4},dt.date(2027,1,15))
+assert not O.markt_toegang({"pc4":["5541"],"dag":4},dt.date(2026,12,25))
+assert any(x.get('historisch') and x['plaats']=='Simpelveld' for x in items)
