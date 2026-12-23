@@ -7,7 +7,7 @@ Gratis dashboard met actuele **wegwerkzaamheden en afsluitingen, evenementen, ke
 |---|---|---|
 | Wegwerk, afsluitingen, evenement-afsluitingen | NDW open data – `planningsfeed_wegwerkzaamheden_en_evenementen` | CC0 |
 | Evenementenvergunningen en -meldingen, kermissen, braderieën, tijdelijke verkeersbesluiten | Gemeenteblad via de KOOP SRU-API (`repository.overheid.nl/sru`), op titel én rubriek | CC0 |
-| Weekmarkten | Vast rooster in `config.json`, overgenomen uit de marktreglementen | — |
+| Weekmarkten | Roosters in `config.json` en `weekmarkten.json`, o.a. Markt-agenda.nl en gemeenten | — |
 | Plaatsen zoeken (in je browser) | PDOK Locatieserver | CC0 |
 | Straatnamen bij wegwerk zonder omschrijving | OpenStreetMap Nominatim (gecachet) | ODbL |
 
@@ -106,3 +106,9 @@ De token kan alleen workflows starten in deze repo. Lekt hij, trek hem in bij Gi
 - **🌐 Google-tijden**: hulppagina `site/openingstijden.html` (eigen venster, CSP alleen `places.googleapis.com`) zoekt per transportcode naam + adres op via Places API (New) Text Search en stuurt alleen de uitkomst terug (postMessage). De planningpagina zelf blijft zonder netwerk. Sleutel en uitkomsten staan alleen in de browser van de planner (60 dagen). Kosten: Text Search Enterprise, 1000 gratis per maand; zet een daglimiet op de sleutel.
 - **🔎 controleer**: opent Google Maps met naam + adres van die stop.
 - **📋 Geen hinder gemeld**: transportcodes plakken → per code + melding uitvinken (alleen in die browser, 120 dagen); terugzetten via *Eerder uitgevinkt*.
+
+### Postcodes en weekmarkten in Planning
+
+Zoek met vier cijfers, een volledige postcode, plaats of gemeente. De zes tekens controleren of de postcode voorkomt. De lijst toont vervolgens alle markten in het viercijferige gebied. Bij een geladen optimiser-export toont de lege zoekopdracht standaard de gebieden van die export. De dagbriefing blijft voor alle ritten gelden.
+
+Bron van postcodes.json is de [CBS-koppeltabel van 1 augustus 2026](https://www.cbs.nl/nl-nl/maatwerk/2026/38/buurt-wijk-en-gemeente-2026-voor-postcode-huisnummer). De letters staan per gemeente als opeenvolgende paren achter het viercijferige gebied. Er staan geen huisnummers in. De kaart gebruikt afzonderlijke PDOK-punten. Postcodeboek en marktregelingen zijn momentopnamen, geen live bevestiging. Controleer uitzonderingen bij de gemeente. Bij ontbrekende tijden wordt de hele dag gemarkeerd voor controle.

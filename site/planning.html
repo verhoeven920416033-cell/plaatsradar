@@ -125,6 +125,9 @@ td.sam{font-weight:700;color:#1f7a4d}
 </header>
 <main>
   <section class="kaart" style="padding:14px;background:white;color:#19354b;border-radius:12px;margin-bottom:12px">
+  <label>Weekmarkten zoeken <input id="marktZoek" type="search" placeholder="Postcode, gemeente of plaats" style="width:min(270px,100%)"></label>
+  <select id="marktProv" aria-label="Provincie"><option value="">Alle provincies</option><option>Noord-Brabant</option><option>Limburg</option><option>Gelderland</option></select>
+  <p id="marktInfo"></p>
   <details id="brief" open></details>
   <label>Reserve per melding (min) <input id="buffer" type="number" min="0" max="120" value="0" style="width:75px"></label>
   </section>
@@ -239,7 +242,19 @@ function briefing(){
   const stops=G?.stops || [];
   const regels=[], ritten=new Map();
   const norm=s=>String(s||"").toLowerCase().replace(/^sint /,"st ").replace(/[^a-z0-9]/g,"");
-  const markten=D.items.filter(x=>x.bron_type==="Marktrooster" && x.start.slice(0,10)>=dag && x.start.slice(0,10)<=iso(eind))
+  const q=$("#marktZoek").value.trim().toLowerCase(), prov=$("#marktProv").value;
+  const pc=q.replace(/\s/g,"").toUpperCase(), boek=D.postcodeboek||{};
+  const gemeenten=new Set((D.plaatsen||[]).filter(p=>!prov||p.provincie===prov).map(p=>p.naam));
+  const codes=Object.entries(boek).filter(([c,ns])=>c.startsWith(pc.slice(0,4)) &&
+    Object.entries(ns).some(([n,v])=>gemeenten.has(n) && (pc.length<=4||v.match(/../g).some(k=>k.startsWith(pc.slice(4))))));
+  const isPC=/^\d/.test(q), gekozen=new Set(codes.map(([c])=>c));
+  const stopPC=new Set(stops.map(s=>s.pc4));
+  const beperk=!q&&!prov&&stopPC.size;
+  $("#marktInfo").textContent=beperk?"Alleen postcodes uit de actieve export. Zoek een postcode of kies een provincie voor andere gebieden.":
+    (isPC&&!codes.length?"Postcode onbekend in deze selectie.":isPC&&codes.length===1?codes[0][0]+" · "+Object.keys(codes[0][1]).join(", ")+" · markten in het viercijferige gebied":
+    "Postcodebron CBS · 1 augustus 2026 · "+(isPC?codes.length:Object.values(boek).filter(ns=>Object.keys(ns).some(n=>gemeenten.has(n))).length)+" postcodegebieden");
+  const markten=D.items.filter(x=>(!prov||gemeenten.has(x.plaats)) && (!beperk||x.pc4?.some(c=>stopPC.has(c))) &&
+    (isPC?x.pc4?.some(c=>gekozen.has(c)):(x.plaats+" "+x.locatie).toLowerCase().includes(q)) && x.bron_type==="Marktrooster" && x.start.slice(0,10)>=dag && x.start.slice(0,10)<=iso(eind))
     .sort((a,b)=>a.start.slice(0,10).localeCompare(b.start.slice(0,10)) || String(a.pc4).localeCompare(String(b.pc4)));
   for(const x of markten){
     const datum=x.start.slice(0,10), direct=[], buurt=[];
@@ -250,7 +265,7 @@ function briefing(){
     }
     const feest=["12-25","12-26","01-01"].includes(datum.slice(5));
     regels.push(`<tr><td>${esc(K.DAGEN[K.weekdag(datum)])} ${datum.slice(5).split("-").reverse().join("-")}<br>${esc(x.tijd)}${feest?"<br><b>Feestdag · verifiëren</b>":""}</td>
-      <td><b>${esc(x.pc4?.join(", ")||"Onbekend")}</b><br>${esc(x.plaats)}<br>${esc(x.locatie)}</td>
+      <td><b>${esc(x.pc4?.join(", ")||"Onbekend")}</b><br>${esc(x.plaats)}<br>${esc(x.locatie)}${x.url?.startsWith("https://")?`<br><a href="${esc(x.url)}" target="_blank" rel="noreferrer">Bron</a>`:""}</td>
       <td>${direct.length?'<strong style="color:#ac2929">Niet inplannen vóór controle</strong><br>'+direct.join("<br>"):"—"}</td>
       <td>${buurt.join("<br>")||"—"}</td></tr>`);
   }
@@ -268,11 +283,13 @@ function briefing(){
   });
   const oud=Date.now()-Date.parse(D.gegenereerd)>3600000;
   $("#brief").innerHTML=`<summary style="cursor:pointer"><b>Weekmarkten en dagbriefing · ${regels.length} markten · ${overzicht.length} ritten</b>${oud?" · ⚠ Gegevens ouder dan één uur":""}</summary>
-    ${dag<D.gegenereerd.slice(0,10)||iso(eind)>D.items.filter(x=>x.bron_type==="Marktrooster").map(x=>x.start.slice(0,10)).sort().pop()?"<b>Week mogelijk onvolledig. Controleer de datums.</b>":""}<p>Vanaf ${dag} · 7 dagen · zes gemeenten rond Eindhoven. Controleer feestdagen, opbouw en toegang. Een postcode alleen bewijst geen afsluiting. De lijst gebruikt alle ritten van de actieve export, ongeacht filters.</p>
+    ${dag<D.gegenereerd.slice(0,10)||Math.round((Date.parse(iso(eind))-Date.parse(D.gegenereerd.slice(0,10)))/86400000)>D.horizon_dagen?"<b>Week mogelijk onvolledig. Controleer de datums.</b>":""}<p>Vanaf ${dag} · 7 dagen · Noord-Brabant, Limburg en Gelderland. Geen vermelding is geen garantie dat er geen markt is. Controleer feestdagen, opbouw en toegang. Een postcode alleen bewijst geen afsluiting. De lijst gebruikt alle ritten van de actieve export, ongeacht filters.</p>
     ${stops.length?"":"<p>Laad een optimiser-Excel voor de klantcodes. Zonder export is er geen klantcontrole.</p>"}
     <div style="overflow:auto"><table style="width:100%;min-width:630px"><thead><tr><th>Dag en tijd</th><th>Postcode en markt</th><th>Marktstraat</th><th>Alleen postcode · controleren</th></tr></thead><tbody>${regels.join("")}</tbody></table></div>
     <h3>Dagbriefing · ${dag}</h3>Alleen hoge en middelhoge meldingen in de stopgebieden. Reserve is een eigen planningsmarge per unieke melding, geen gemeten vertraging.<ul>${overzicht.join("")}</ul>`;
 }
+$("#marktZoek").oninput=briefing;
+$("#marktProv").onchange=briefing;
 $("#buffer").onchange=briefing;
 $("#datum").addEventListener("change",briefing);
 

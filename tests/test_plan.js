@@ -193,7 +193,7 @@ assert.deepEqual(s.map(r => [r.pc4, r.samen, r.diensten.GROEP_A, r.diensten.GROE
 {
  const html=require("fs").readFileSync(path.join(__dirname,"../site/planning.html"),"utf8");
  const code=html.slice(html.indexOf("function briefing()"),html.indexOf('$("#buffer").onchange'));
- const velden={"#brief":{},"#buffer":{value:"5"},"#datum":{value:"2026-12-23"}};
+ const velden={"#marktZoek":{value:""},"#marktInfo":{},"#marktProv":{value:""},"#brief":{},"#buffer":{value:"5"},"#datum":{value:"2026-12-23"}};
  const markt={id:"test",cat:"markt",bron_type:"Marktrooster",pc4:["1234"],straten:["Pleintje"],start:"2026-12-23T09:00",hinder:"hoog",titel:"Weekmarkt Pleintje"};
  const stop={pc4:"1234",rit:"Rit A",straat:"Pleintje",klant:"TEST1"};
  const G={stops:[stop,{...stop,straat:"Zijstraat",klant:"TEST2"},{...stop,datum:"2026-12-24",klant:"TEST3"}]};
@@ -203,4 +203,6 @@ assert.deepEqual(s.map(r => [r.pc4, r.samen, r.diensten.GROEP_A, r.diensten.GROE
  assert(/Niet inplannen[^]*TEST1[^]*<\/td>[^]*TEST2/.test(resultaat));
  assert(!resultaat.includes("TEST3") && resultaat.includes("reserve 5 min"));
  assert(K.klantHinder([stop],[markt],{datum:"2026-12-23"}).length===1);
+ ctx.D.plaatsen=[{naam:"Teststad",provincie:"Limburg"}];markt.plaats="Teststad";ctx.D.postcodeboek={"1234":{Teststad:"ABCD"}};
+ for(const [q,ok] of [["1234 AB",true],["1234BC",false],["1234",true],["Teststad",true]]){velden["#marktZoek"].value=q;require("vm").runInNewContext(code+";briefing()",ctx);assert.strictEqual(velden["#brief"].innerHTML.includes("TEST1"),ok);}
 }

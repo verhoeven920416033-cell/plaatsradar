@@ -61,3 +61,15 @@ assert [i.get("pc4") for i in its] == [["5611"], ["5612"], None, ["5611", "5612"
 assert "_pts" in its[3]  # blijft staan: main maakt er de vorm (pts) van
 assert "_pts" in O.finish_ndw(ruw)[0]
 print("postcodes OK")
+
+root = Path(__file__).resolve().parent.parent
+pc = json.loads((root / 'postcodes.json').read_text())
+markt = json.loads((root / 'weekmarkten.json').read_text()) + json.loads((root / 'config.json').read_text())['markten']
+assert {n for ns in pc.values() for n in ns} == {g['naam'] for g in json.loads((root/'gemeenten.json').read_text())['gemeenten']}
+assert all(m['plaats'] in pc[m['pc4'][0]] for m in markt)
+items = O.build_markets({'markten':markt}, dt.date(2026,12,23), dt.date(2027,1,20))
+assert len(items) == len({x['id'] for x in items})
+assert all(x['start'] < x['eind'] for x in items)
+for n,date in [('Asten','2027-01-13'),('Someren','2027-01-06')]:
+    assert next(x['start'][:10] for x in items if x['plaats']==n and x['start'].startswith('2027'))==date
+print('Regiomarkten OK')
