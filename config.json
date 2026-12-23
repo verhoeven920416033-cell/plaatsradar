@@ -15,8 +15,14 @@
    "dag": 1,
    "van": "09:00",
    "tot": "16:00",
-   "locatie": "Centrum (Markt / 18 Septemberplein)",
-   "bron": "Marktreglement Eindhoven 2022"
+   "locatie": "Centrum, 18 Septemberplein",
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5611"
+   ],
+   "straten": [
+    "18 Septemberplein"
+   ]
   },
   {
    "plaats": "Eindhoven",
@@ -24,7 +30,13 @@
    "van": "09:00",
    "tot": "12:00",
    "locatie": "Winkelcentrum Woensel",
-   "bron": "Marktreglement Eindhoven 2022"
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5625"
+   ],
+   "straten": [
+    "Winkelcentrum Woensel"
+   ]
   },
   {
    "plaats": "Eindhoven",
@@ -32,7 +44,13 @@
    "van": "12:00",
    "tot": "16:30",
    "locatie": "Sint Gerardusplein",
-   "bron": "Marktreglement Eindhoven 2022"
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5644"
+   ],
+   "straten": [
+    "Sint Gerardusplein"
+   ]
   },
   {
    "plaats": "Eindhoven",
@@ -40,7 +58,13 @@
    "van": "10:00",
    "tot": "17:00",
    "locatie": "Woenselse Markt",
-   "bron": "Marktreglement Eindhoven 2022"
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5612"
+   ],
+   "straten": [
+    "Woenselse Markt"
+   ]
   },
   {
    "plaats": "Eindhoven",
@@ -48,7 +72,13 @@
    "van": "12:00",
    "tot": "16:30",
    "locatie": "Tarwelaan",
-   "bron": "Marktreglement Eindhoven 2022"
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5632"
+   ],
+   "straten": [
+    "Tarwelaan"
+   ]
   },
   {
    "plaats": "Eindhoven",
@@ -56,7 +86,13 @@
    "van": "13:00",
    "tot": "16:30",
    "locatie": "Kastelenplein",
-   "bron": "Marktreglement Eindhoven 2022"
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5653"
+   ],
+   "straten": [
+    "Kastelenplein"
+   ]
   },
   {
    "plaats": "Eindhoven",
@@ -64,7 +100,14 @@
    "van": "09:00",
    "tot": "12:00",
    "locatie": "Tongelresestraat / Rietvinkstraat",
-   "bron": "Marktreglement Eindhoven 2022"
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5613"
+   ],
+   "straten": [
+    "Tongelresestraat",
+    "Rietvinkstraat"
+   ]
   },
   {
    "plaats": "Eindhoven",
@@ -72,7 +115,13 @@
    "van": "13:00",
    "tot": "16:30",
    "locatie": "Sint Trudoplein",
-   "bron": "Marktreglement Eindhoven 2022"
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5616"
+   ],
+   "straten": [
+    "Sint Trudoplein"
+   ]
   },
   {
    "plaats": "Eindhoven",
@@ -80,7 +129,14 @@
    "van": "10:00",
    "tot": "15:00",
    "locatie": "Acht",
-   "bron": "Marktreglement Eindhoven 2022"
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5626"
+   ],
+   "straten": [
+    "IJsselstraat",
+    "Lekstraat"
+   ]
   },
   {
    "plaats": "Eindhoven",
@@ -88,7 +144,13 @@
    "van": "10:00",
    "tot": "18:00",
    "locatie": "Catharinaplein (Catharinamarket)",
-   "bron": "Marktreglement Eindhoven 2022"
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5611"
+   ],
+   "straten": [
+    "Catharinaplein"
+   ]
   },
   {
    "plaats": "Eindhoven",
@@ -96,7 +158,17 @@
    "van": "10:00",
    "tot": "16:00",
    "locatie": "Wilhelminaplein (Duurzame Weekmarkt)",
-   "bron": "Marktreglement Eindhoven 2022"
+   "bron": "Marktreglement Eindhoven 2022",
+   "pc4": [
+    "5611"
+   ],
+   "straten": [
+    "Wilhelminaplein"
+   ],
+   "vervalt": [
+    "2026-12-26",
+    "2027-01-02"
+   ]
   },
   {
    "plaats": "Helmond",
@@ -104,7 +176,14 @@
    "van": "08:30",
    "tot": "15:00",
    "locatie": "Centrum, Markt / Ameidewal",
-   "bron": "VisitBrabant / Omroep Brabant"
+   "bron": "VisitBrabant / Omroep Brabant",
+   "pc4": [
+    "5701"
+   ],
+   "straten": [
+    "Markt",
+    "Ameidewal"
+   ]
   },
   {
    "plaats": "Helmond",
@@ -112,7 +191,13 @@
    "van": "08:30",
    "tot": "12:30",
    "locatie": "Brouwhuis, winkelcentrum Brouwhorst",
-   "bron": "Omroep Brabant"
+   "bron": "Omroep Brabant",
+   "pc4": [
+    "5704"
+   ],
+   "straten": [
+    "Brouwhorst"
+   ]
   },
   {
    "plaats": "Veldhoven",
@@ -120,7 +205,13 @@
    "van": "10:30",
    "tot": "16:30",
    "locatie": "Plein Meiveld",
-   "bron": "Marktreglement Veldhoven (gmb-2025-472005)"
+   "bron": "Marktreglement Veldhoven (gmb-2025-472005)",
+   "pc4": [
+    "5501"
+   ],
+   "straten": [
+    "Meiveld"
+   ]
   },
   {
    "plaats": "Best",
@@ -128,23 +219,41 @@
    "van": "08:00",
    "tot": "13:00",
    "locatie": "Rondom het gemeentehuis",
-   "bron": "Marktregeling Best 2016 (gmb-2019-218112)"
+   "bron": "Marktregeling Best 2016 (gmb-2019-218112)",
+   "pc4": [
+    "5683"
+   ],
+   "straten": [
+    "Dorpsplein"
+   ]
   },
   {
    "plaats": "Geldrop-Mierlo",
    "dag": 2,
-   "van": "12:30",
+   "van": "11:00",
    "tot": "17:00",
    "locatie": "Geldrop, de Heuvel",
-   "bron": "Marktverordening Geldrop-Mierlo 2011"
+   "bron": "Gemeente Geldrop-Mierlo en Markt-agenda 2026",
+   "pc4": [
+    "5664"
+   ],
+   "straten": [
+    "Heuvel"
+   ]
   },
   {
    "plaats": "Geldrop-Mierlo",
    "dag": 3,
    "van": "09:00",
    "tot": "12:30",
-   "locatie": "Mierlo, centrum",
-   "bron": "Marktverordening Geldrop-Mierlo 2011"
+   "locatie": "Mierlo, Molenplein",
+   "bron": "Marktverordening Geldrop-Mierlo 2011",
+   "pc4": [
+    "5731"
+   ],
+   "straten": [
+    "Molenplein"
+   ]
   },
   {
    "plaats": "Nuenen, Gerwen en Nederwetten",
@@ -152,7 +261,13 @@
    "van": "10:00",
    "tot": "15:00",
    "locatie": "Park (bij de kiosk)",
-   "bron": "gemeente Nuenen"
+   "bron": "gemeente Nuenen",
+   "pc4": [
+    "5671"
+   ],
+   "straten": [
+    "Park"
+   ]
   }
  ]
 }
