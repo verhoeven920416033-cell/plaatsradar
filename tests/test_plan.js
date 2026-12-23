@@ -188,3 +188,19 @@ assert.deepEqual(s.map(r => [r.pc4, r.samen, r.diensten.GROEP_A, r.diensten.GROE
   if (P.tijdControle({klant:"N9", wd:5, tijd:"", van:"08:00", tot:"17:00"}, new Map([["N9", {5:["08:00","17:00"]}]]), G).some(x => x.soort.startsWith("g-"))) fout("eigen lijst gaat voor");
   console.log("tijd + openingstijden OK");
 }
+
+// Controleer de briefing met fictieve stops, ook zonder netwerk of browser.
+{
+ const html=require("fs").readFileSync(path.join(__dirname,"../site/planning.html"),"utf8");
+ const code=html.slice(html.indexOf("function briefing()"),html.indexOf('$("#buffer").onchange'));
+ const velden={"#brief":{},"#buffer":{value:"5"},"#datum":{value:"2026-12-23"}};
+ const markt={id:"test",cat:"markt",bron_type:"Marktrooster",pc4:["1234"],straten:["Pleintje"],start:"2026-12-23T09:00",hinder:"hoog",titel:"Weekmarkt Pleintje"};
+ const stop={pc4:"1234",rit:"Rit A",straat:"Pleintje",klant:"TEST1"};
+ const G={stops:[stop,{...stop,straat:"Zijstraat",klant:"TEST2"},{...stop,datum:"2026-12-24",klant:"TEST3"}]};
+ const ctx={K,H:require("../site/hulp.js"),D:{items:[markt],gegenereerd:"2026-12-23T08:00+01:00"},G,$:s=>velden[s],esc:String,iso:()=>"2026-12-29"};
+ require("vm").runInNewContext(code+";briefing()",ctx);
+ const resultaat=velden["#brief"].innerHTML;
+ assert(/Niet inplannen[^]*TEST1[^]*<\/td>[^]*TEST2/.test(resultaat));
+ assert(!resultaat.includes("TEST3") && resultaat.includes("reserve 5 min"));
+ assert(K.klantHinder([stop],[markt],{datum:"2026-12-23"}).length===1);
+}

@@ -176,7 +176,7 @@ function planDag(gebieden, items, opt) {
   const gemVan = new Map((opt.woonplaatsen || []).map(w => [kern(w.naam), w.gemeente]));
   const plaatsGem = new Map(); for (const v of pc.values()) { const gm = gemVan.get(kern(v.plaats)); if (gm) plaatsGem.set(v.plaats, gm); }
   const hOk = x => opt.hinder ? opt.hinder.has(x.hinder === "geen" ? "laag" : x.hinder) : (opt.laag || x.hinder !== "laag");
-  const relevant = items.filter(x => !x.fiets && x.cat !== "markt" && hOk(x) && (!opt.soort || opt.soort(x)) && (!opt.extra || opt.extra(x)) && actief(x, opt.datum));
+  const relevant = items.filter(x => !x.fiets && hOk(x) && (!opt.soort || opt.soort(x)) && (!opt.extra || opt.extra(x)) && actief(x, opt.datum));
   const perPlaats = new Map(), zonder = new Map(), geteld = new Set();
   const voeg = (plaats, rij) => { if (!perPlaats.has(plaats)) perPlaats.set(plaats, {plaats, groepen: new Set(), pc4: new Set(), rijen: []}); const p = perPlaats.get(plaats);
     if (!p.rijen.some(r => r.x.id === rij.x.id)) p.rijen.push(rij); rij.groepen.forEach(g => p.groepen.add(g)); rij.pc4.forEach(q => p.pc4.add(q)); };
@@ -219,7 +219,7 @@ function klantHinder(stops, items, opt) {
   const hOk = x => opt.hinder ? opt.hinder.has(x.hinder === "geen" ? "laag" : x.hinder) : x.hinder !== "laag";
   const zonderOml = t => String(t || "").split(/(?<=[.!?])\s+|\s·\s/).filter(z => !/omgeleid|omleiding/i.test(z)).join(" ");
   const perPc = new Map(), alle = [];
-  for (const x of items) if (!x.fiets && x.cat !== "markt" && hOk(x) && (!opt.soort || opt.soort(x)) && (!opt.extra || opt.extra(x)) && actief(x, opt.datum)) {
+  for (const x of items) if (!x.fiets && hOk(x) && (!opt.soort || opt.soort(x)) && (!opt.extra || opt.extra(x)) && actief(x, opt.datum)) {
     const t = straatKern(`${x.titel} ${x.locatie || ""} ${zonderOml(x.toelichting)}`), a = {x, t};
     alle.push(a);
     for (const q of x.pc4 || []) { if (!perPc.has(q)) perPc.set(q, []); perPc.get(q).push(a); }

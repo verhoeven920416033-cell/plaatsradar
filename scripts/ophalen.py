@@ -828,14 +828,14 @@ def build_markets(cfg, today: dt.date, horizon_end: dt.date):
     d = today
     while d <= horizon_end:
         for m in cfg.get("markten", []):
-            if d.weekday() == m["dag"]:
+            if d.weekday() == m["dag"] and d.isoformat() not in m.get("vervalt", []):
                 items.append({
                     "id": f"markt-{m['plaats']}-{m['locatie']}-{d.isoformat()}", "plaats": m["plaats"], "cat": "markt",
                     "label": "Weekmarkt", "titel": f"Weekmarkt {m['locatie']}", "locatie": m["locatie"],
                     "start": f"{d.isoformat()}T{m['van']}", "eind": f"{d.isoformat()}T{m['tot']}",
                     "tijd": f"{m['van']}–{m['tot']}", "hinder": "middel" if "entrum" in m["locatie"] else "laag",
                     "snelweg": False, "toelichting": "", "dag": DAGEN[m["dag"]],
-                    "bron": m.get("bron", "config"), "bron_type": "Marktrooster", "url": "",
+                    "bron": m.get("bron", "config"), "pc4": m.get("pc4", []), "straten": m.get("straten", []), "bron_type": "Marktrooster", "url": "",
                 })
         d += dt.timedelta(days=1)
     return items
