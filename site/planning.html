@@ -167,7 +167,7 @@ td.sam{font-weight:700;color:#1f7a4d}
         <input type="time" id="tvVan" aria-label="Tijdvak van" style="padding:5px 8px;border:1px solid var(--line);border-radius:8px;font:inherit">–<input type="time" id="tvTot" aria-label="Tijdvak tot" style="padding:5px 8px;border:1px solid var(--line);border-radius:8px;font:inherit">
         <span class="lbl" style="margin-left:8px">Tonen</span><span class="chip" id="fNieuw">Alleen nieuw</span><span class="chip" id="fVerb">Verberg verwerkt</span></div>
       <div class="row"><button class="btn" id="reset">Filters wissen</button><span style="flex:1"></span>
-        <button class="btn pri" id="excel">Download Excel</button><button class="btn" id="print">Print</button><button class="btn" id="wis">Wis</button></div>
+        <button class="btn pri" id="excel">Controlerapport</button><button class="btn" id="print">Print</button><button class="btn" id="wis">Wis</button></div>
     </section>
     <p class="meta"><b>Vertrouwelijk: dit overzicht bevat planningsgegevens.</b> <span id="kop"></span></p>
     <div class="kpis" id="kpis"></div>
@@ -242,11 +242,28 @@ function briefing(){
   const stops=G?.stops || [];
   const paneel=$("#dagstop");
   if(paneel){
-    const lijst=K.dagControle(G,D,dag).slice(1), n=lijst.filter(r=>r[0]==="NIET PLANNEN").length;
+    const lijst=K.dagControle(G,D,dag,Date.now(),OPEN.lijst,GMAP).slice(1), n=lijst.filter(r=>r[0]==="NIET PLANNEN").length;
+    const kandidaten=K.werkLijst(G,D,dag,Date.now(),OPEN.lijst,GMAP);
     paneel.innerHTML=`<h3>Bereikbaarheid · ${esc(dag)} · alle ritten van de actieve import</h3>
       <b style="color:#992733">${n} niet plannen</b> · <b style="color:#854600">${lijst.length-n} vasthouden</b>
       <p>${stops.length?"Controleer vóór indeling. Ook buiten de markturen geldt het dagadvies.":"Geen klantcontrole zonder optimiser-export."} Geen melding geeft geen vrijgave. Controleer ook aanrijroutes en ontbrekende adressen. De externe planner blijft ongewijzigd.</p>
+      ${stops.length?`<p><b>${kandidaten.length} stops voor handmatige controle</b> · Bij invoerfouten, een ontbrekende broncontrole of overgeslagen ritten blijft de werklijst dicht.</p>
+      ${kandidaten.length?`<details><summary>Werklijst maken · ${esc(NAAM)}</summary><p>Vink uitsluitend adressen aan waarvan toegang, opening en aanrijroute op ${esc(dag)} zijn bevestigd. Een vinkje geldt alleen voor deze weergave.</p>
+      <div style="max-height:300px;overflow:auto">${kandidaten.map((s,i)=>`<label style="display:block;padding:7px"><input type="checkbox" data-vrij="${i}"> ${esc([s.klant,s.rit,s.straat,s.nr,s.postcode,s.plaats,s.tijd].join(" "))}</label>`).join("")}</div>
+      <button class="btn pri" id="werkDownload">Alleen bevestigde stops naar Excel</button></details>`:""}`:""}
       ${lijst.length?`<details open><summary>Geogrouping · controlelijst in Excel</summary><div style="overflow:auto;max-height:300px"><table><thead><tr><th>Dagadvies</th><th>Code en rit</th><th>Adres</th><th>Reden</th></tr></thead><tbody>${lijst.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r.slice(2,4).join(" "))}</td><td>${esc(r.slice(4,8).join(" "))}</td><td>${esc(r[8])}</td></tr>`).join("")}</tbody></table></div></details>`:""}`;
+    const knop=$("#werkDownload");
+    if(knop)knop.onclick=()=>{
+      if(dag!==$("#datum").value||stops!==G?.stops){briefing();return}
+      const nu=new Set(K.werkLijst(G,D,dag,Date.now(),OPEN.lijst,GMAP));
+      const gekozen=[...paneel.querySelectorAll("[data-vrij]:checked")].map(el=>kandidaten[Number(el.dataset.vrij)]);
+      if(!gekozen.length){fout("Bevestig eerst de bereikbaarheid per stop.");return}
+      if(gekozen.some(s=>!nu.has(s))){briefing();fout("De controle is gewijzigd. Controleer de stops opnieuw.");return}
+      const rijen=[["Rijdag","Transportcode","Rit","Postcode","Straat","Nummer","Plaats","Aankomst","Bron bijgewerkt"],...gekozen.map(s=>[dag,s.klant,s.rit,s.postcode,s.straat,s.nr,s.plaats,s.tijd,D.gegenereerd])];
+      const a=document.createElement("a");
+      a.href=URL.createObjectURL(X.schrijf([{naam:"Bevestigde stops",rijen}]));
+      a.download="werklijst-"+dag+".xlsx";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+    };
   }
   const regels=[], ritten=new Map();
   const norm=s=>String(s||"").toLowerCase().replace(/^sint /,"st ").replace(/[^a-z0-9]/g,"");
@@ -331,6 +348,7 @@ const klaar = laad().catch(e => fout("Meldingen laden mislukt: " + e.message));
 
 async function leesExcel(f){
   fout(""); await klaar; if (!D) return;
+  $("#dagstop").replaceChildren();
   try {
     if (!/\.xlsx$/i.test(f.name)) throw new Error("Kies een .xlsx-bestand (oud .xls: eerst opslaan als .xlsx).");
     RUW = await X.lees(await f.arrayBuffer()); NAAM = f.name;  // alleen in het geheugen, voor het wisselen van kolommen
@@ -629,9 +647,9 @@ function excel(){
     ...KR2.map(c => [c.rit === "Zonder rit" ? "" : c.rit.replace(/^Rit /, ""), c.postcode, c.plaats, [...c.tijden].sort().join(", "), [...c.straten].join(", "), c.klanten.size, [...c.klanten.keys()].join(", "), c.h, c.m.map(m => m.x.titel).join(" | "), c.m[0].niveau === "dichtbij" ? `om de hoek (${c.m[0].afstand} m)` : c.m[0].niveau === "gebied" ? "postcodegebied" : "straat", c.m[0].x.url || ""])]});
   if (KR.length) bladen.splice(1, 0, {naam:"Opdrachten", rijen:[["Postcode","Transportcode","Plaats","Straat","Huisnummer","Hinder","Soort","Melding","Wanneer","Match","Link"],
     ...KR.map(r => [r.postcode, r.klant, r.plaats, r.straat, r.nr, r.x.hinder, r.x.label, r.x.titel, wanneer(r.x), r.niveau === "dichtbij" ? `om de hoek (${r.afstand} m)` : r.niveau === "gebied" ? "postcodegebied" : "straat", r.x.url || ""])]});
-  if(G?.stops?.length||G?.fout?.length)bladen.unshift({naam:"Dagadvies",rijen:K.dagControle(G,D,R.datum)});
+  if(G?.stops?.length||G?.fout?.length)bladen.unshift({naam:"Dagadvies",rijen:K.dagControle(G,D,R.datum,Date.now(),OPEN.lijst,GMAP)});
   const a = document.createElement("a"); a.href = URL.createObjectURL(X.schrijf(bladen));
-  a.download = `planning-${R.datum}${FILTER ? "-filter" : ""}.xlsx`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  a.download = `controlerapport-${R.datum}${FILTER ? "-filter" : ""}.xlsx`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
 }
 $("#bestand").addEventListener("change", e => { const f = [...e.target.files]; e.target.value = ""; if (f.length) leesAlle(f); });
 const drop = $("#drop");

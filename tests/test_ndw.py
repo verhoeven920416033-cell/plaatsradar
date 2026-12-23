@@ -77,3 +77,7 @@ assert O.markt_toegang({"pc4":["5541"],"dag":4},dt.date(2027,1,8))["wegvak"]==["
 assert not O.markt_toegang({"pc4":["5541"],"dag":4},dt.date(2027,1,15))
 assert not O.markt_toegang({"pc4":["5541"],"dag":4},dt.date(2026,12,25))
 assert any(x.get('historisch') and x['plaats']=='Simpelveld' for x in items)
+assert any(x['locatie']=="Beekstraat, Meerssen" and x["afsluituren"]=="05:00–17:00" for x in items)
+assert any(x.get('wegvak')==['Raadhuisplein'] and x['plaats']=='Best' for x in items)
+d=dt.date(2027,2,5)
+assert any("Oude Doesburgseweg" in x["locatie"] for x in O.build_markets({'markten':markt},d,d))
